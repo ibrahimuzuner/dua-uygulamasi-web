@@ -1,0 +1,127 @@
+[
+  {
+    "id": "k01",
+    "sure": "Âl-i İmrân 3/96",
+    "yer": "Kâbe, Mekke",
+    "gorsel": "Kaaba Mirror like.jpg",
+    "kredi": "Muhammad Mahdi Karim, CC BY-SA 3.0",
+    "ayetler": [
+      {
+        "sure": 3,
+        "ayet": 96,
+        "arapca": "إِنَّ أَوَّلَ بَيْتٍ وُضِعَ لِلنَّاسِ لَلَّذِي بِبَكَّةَ مُبَارَكًا وَهُدًى لِلْعَالَمِينَ",
+        "meal": "Şüphesiz insanlar için kurulan ilk ev, Mekke'deki o mübarek ve âlemlere yol gösteren Kâbe'dir."
+      }
+    ]
+  },
+  {
+    "id": "k02",
+    "sure": "İsrâ 17/1",
+    "yer": "Mescid-i Aksâ, Kudüs",
+    "gorsel": "Jerusalem-2007-Temple Mount-Al-Aqsa Mosque 01.jpg",
+    "kredi": "Godot13, Wikimedia Commons",
+    "ayetler": [
+      {
+        "sure": 17,
+        "ayet": 1,
+        "arapca": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا ۚ إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ",
+        "meal": "Kendisine âyetlerimizden bir kısmını gösterelim diye kulunu bir gece Mescid-i Haram'dan, çevresini bereketli kıldığımız Mescid-i Aksâ'ya götüren Allah'ın şanı yücedir. Şüphesiz O, hakkıyla işitendir, hakkıyla görendir."
+      }
+    ]
+  },
+  {
+    "id": "k03",
+    "sure": "Ra'd 13/28",
+    "yer": "Mescid-i Nebevî, Medine",
+    "gorsel": "The Green Dome, Masjid Nabawi, Madina.jpg",
+    "kredi": "Muhammad Mahdi Karim, Wikimedia Commons",
+    "ayetler": [
+      {
+        "sure": 13,
+        "ayet": 28,
+        "arapca": "الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُمْ بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+        "meal": "Onlar, iman edenler ve kalpleri Allah'ı anmakla huzura kavuşanlardır. Bilesiniz ki kalpler ancak Allah'ı anmakla huzur bulur."
+      }
+    ]
+  },
+  {
+    "id": "k04",
+    "sure": "İnşirâh 94/5-6",
+    "yer": "Süleymaniye Camii, İstanbul",
+    "gorsel": "Courtyard of the Süleymaniye Mosque in Istanbul, Turkey 001.jpg",
+    "kredi": "Wikimedia Commons",
+    "ayetler": [
+      {
+        "sure": 94,
+        "ayet": 5,
+        "arapca": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+        "meal": "Şüphesiz güçlükle beraber bir kolaylık vardır."
+      },
+      {
+        "sure": 94,
+        "ayet": 6,
+        "arapca": "إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+        "meal": "Gerçekten güçlükle beraber bir kolaylık vardır."
+      }
+    ]
+  },
+  {
+    "id": "k05",
+    "sure": "İhlâs Sûresi",
+    "yer": "Mescid-i Haram, Mekke",
+    "gorsel": "Mosquée Masjid el Haram à la Mecque.jpg",
+    "kredi": "Tab59, CC BY-SA 2.0",
+    "ayetler": [
+      { "sure": 112, "ayet": 1, "arapca": "قُلْ هُوَ اللَّهُ أَحَدٌ", "meal": "De ki: O Allah birdir." },
+      { "sure": 112, "ayet": 2, "arapca": "اللَّهُ الصَّمَدُ", "meal": "Allah Samed'dir; her şey O'na muhtaçtır, O hiçbir şeye muhtaç değildir." },
+      { "sure": 112, "ayet": 3, "arapca": "لَمْ يَلِدْ وَلَمْ يُولَدْ", "meal": "O doğurmamış ve doğurulmamıştır." },
+      { "sure": 112, "ayet": 4, "arapca": "وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ", "meal": "Hiçbir şey O'na denk değildir." }
+    ]
+  },
+  {
+    "id": "k06",
+    "sure": "Zümer 39/53",
+    "yer": "Mescid-i Nebevî, Medine",
+    "gorsel": "Masjid Nabawi The Prophet's Mosque, Madina.jpg",
+    "kredi": "Muhammad Mahdi Karim, Wikimedia Commons",
+    "ayetler": [
+      {
+        "sure": 39,
+        "ayet": 53,
+        "arapca": "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنْفُسِهِمْ لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ",
+        "meal": "De ki: Ey kendilerinin aleyhine olarak haddi aşan kullarım! Allah'ın rahmetinden ümidinizi kesmeyin. Çünkü Allah bütün günahları bağışlar. Şüphesiz O, çok bağışlayandır, çok merhamet edendir."
+      }
+    ]
+  },
+  {
+    "id": "k07",
+    "sure": "Bakara 2/186",
+    "yer": "Süleymaniye Camii, İstanbul",
+    "gorsel": "20111225 Suleymaniye Mosque Istanbul Turkey Panoramic.jpg",
+    "kredi": "Ggia, CC BY-SA 3.0",
+    "ayetler": [
+      {
+        "sure": 2,
+        "ayet": 186,
+        "arapca": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا لِي وَلْيُؤْمِنُوا بِي لَعَلَّهُمْ يَرْشُدُونَ",
+        "meal": "Kullarım sana beni sorduklarında bilsinler ki ben onlara çok yakınım. Bana dua edince, dua edenin dileğine karşılık veririm. O hâlde doğru yolu bulmaları için benim davetime uysunlar ve bana iman etsinler."
+      }
+    ]
+  },
+  {
+    "id": "k08",
+    "sure": "Fâtiha Sûresi",
+    "yer": "Kâbe, Mekke",
+    "gorsel": "The Kaaba during Hajj.jpg",
+    "kredi": "Wikimedia Commons",
+    "ayetler": [
+      { "sure": 1, "ayet": 1, "arapca": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ", "meal": "Rahmân ve Rahîm olan Allah'ın adıyla." },
+      { "sure": 1, "ayet": 2, "arapca": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ", "meal": "Hamd, âlemlerin Rabbi Allah'a mahsustur." },
+      { "sure": 1, "ayet": 3, "arapca": "الرَّحْمَٰنِ الرَّحِيمِ", "meal": "O, Rahmân'dır, Rahîm'dir." },
+      { "sure": 1, "ayet": 4, "arapca": "مَالِكِ يَوْمِ الدِّينِ", "meal": "Din gününün sahibidir." },
+      { "sure": 1, "ayet": 5, "arapca": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", "meal": "Yalnız sana ibadet eder, yalnız senden yardım dileriz." },
+      { "sure": 1, "ayet": 6, "arapca": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ", "meal": "Bizi doğru yola ilet." },
+      { "sure": 1, "ayet": 7, "arapca": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ", "meal": "Kendilerine nimet verdiklerinin yoluna; gazaba uğramışların ve sapmışların yoluna değil." }
+    ]
+  }
+]

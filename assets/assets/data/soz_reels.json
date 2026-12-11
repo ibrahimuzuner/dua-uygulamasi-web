@@ -1,0 +1,73 @@
+[
+  {
+    "id": "s01",
+    "sabit": "“Vardır Allah'ın bir bildiği..”",
+    "kaynak": "",
+    "gorsel": "Selimiye Mosque dome (retouched2).jpg",
+    "kredi": "Wikimedia Commons",
+    "yer": "Selimiye Camii, Edirne",
+    "satirlar": [
+      { "ust": "sen yorulursun", "alt": "“Allah sana güç verir”" },
+      { "ust": "sen yalnız kalırsın", "alt": "“Allah seninle olur”" },
+      { "ust": "sen anlamazsın", "alt": "“Allah en hayırlısını yazar”" },
+      { "ust": "sen vazgeçersin", "alt": "“Allah senden vazgeçmez”" }
+    ],
+    "arkaSes": [ { "sure": 2, "ayet": 216 } ]
+  },
+  {
+    "id": "s02",
+    "sabit": "“Kalpler ancak Allah'ı anmakla huzur bulur.”",
+    "kaynak": "Ra'd 13/28",
+    "gorsel": "20101213 Suleymaniye Mosque Istanbul inside vertical Panorama.jpg",
+    "kredi": "Wikimedia Commons, CC BY-SA 3.0",
+    "yer": "Süleymaniye Camii, İstanbul",
+    "satirlar": [
+      { "ust": "dünya seni yorar", "alt": "“zikir seni dinlendirir”" },
+      { "ust": "insanlar unutur", "alt": "“Allah unutmaz”" },
+      { "ust": "kapılar kapanır", "alt": "“O'nun kapısı hep açıktır”" }
+    ],
+    "arkaSes": [ { "sure": 13, "ayet": 28 } ]
+  },
+  {
+    "id": "s03",
+    "sabit": "“Rabbin seni terk etmedi.”",
+    "kaynak": "Duhâ 93/3",
+    "gorsel": "Sultan Ahmet Mosque February 2013.jpg",
+    "kredi": "Arild Vågen, Wikimedia Commons",
+    "yer": "Sultanahmet Camii, İstanbul",
+    "satirlar": [
+      { "ust": "dua edersin, cevap gecikir", "alt": "“ama Allah duyar”" },
+      { "ust": "beklersin, sabredersin", "alt": "“Allah en güzelini hazırlar”" },
+      { "ust": "sen bilmezsin", "alt": "“Allah bilir”" }
+    ],
+    "arkaSes": [ { "sure": 93, "ayet": 3 }, { "sure": 93, "ayet": 4 }, { "sure": 93, "ayet": 5 } ]
+  },
+  {
+    "id": "s04",
+    "sabit": "“Şüphesiz güçlükle beraber bir kolaylık vardır.”",
+    "kaynak": "İnşirâh 94/5",
+    "gorsel": "Istanbul IMG 0757 (6293599934).jpg",
+    "kredi": "Wikimedia Commons, CC BY 2.0",
+    "yer": "Sultanahmet Camii, İstanbul",
+    "satirlar": [
+      { "ust": "geceler uzun gelir", "alt": "“ama sabah mutlaka gelir”" },
+      { "ust": "yük ağırlaşır", "alt": "“Allah taşıyamayacağın yükü vermez”" },
+      { "ust": "sen düşersin", "alt": "“Allah seni kaldırır”" }
+    ],
+    "arkaSes": [ { "sure": 94, "ayet": 5 }, { "sure": 94, "ayet": 6 } ]
+  },
+  {
+    "id": "s05",
+    "sabit": "“Allah sabredenlerle beraberdir.”",
+    "kaynak": "Bakara 2/153",
+    "gorsel": "Süleymaniye Mosque dome.JPG",
+    "kredi": "Wikimedia Commons, CC BY-SA 3.0",
+    "yer": "Süleymaniye Camii, İstanbul",
+    "satirlar": [
+      { "ust": "sen sabredersin", "alt": "“Allah yanında olur”" },
+      { "ust": "zaman geçer", "alt": "“sabır meyvesini verir”" },
+      { "ust": "dert biter", "alt": "“imanın kalır”" }
+    ],
+    "arkaSes": [ { "sure": 2, "ayet": 153 } ]
+  }
+]
