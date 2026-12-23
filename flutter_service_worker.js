@@ -3,11 +3,13 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"assets/AssetManifest.bin": "debb090b459958d0122b5a395d24fca2",
-"assets/AssetManifest.bin.json": "b22de341d68995671d7b9149b1862498",
-"assets/AssetManifest.json": "e31841faeaac7efcc17c45b9e91a9b54",
+const RESOURCES = {"assets/AssetManifest.bin": "8778f868c4d30c6b82a897675316ef54",
+"assets/AssetManifest.bin.json": "f6adf4e5755f7bd9ba434f55ec8ea3bb",
+"assets/AssetManifest.json": "deb623d29fb34e327e4703eab19fb5d3",
 "assets/assets/data/dualar.json": "2852ba26f06d17128114eb17530ef423",
+"assets/assets/data/esma.json": "6c4612b54bd2f0b5d6e54204b392524d",
 "assets/assets/data/kuran_reels.json": "1aa1aa6d33d977e24ec1508e4345d0a1",
+"assets/assets/data/ogren.json": "32230f0b42b5a9cff508a0cf39371550",
 "assets/assets/data/soz_reels.json": "1df75520845886bf00cb848def332eaf",
 "assets/assets/fonts/Amiri-Regular.ttf": "5801fed976868a25cb76c6969c7d46bd",
 "assets/assets/fonts/AmiriQuran.ttf": "467332b2f8d94d79d936a75fc9922794",
@@ -133,9 +135,10 @@ const RESOURCES = {"assets/AssetManifest.bin": "debb090b459958d0122b5a395d24fca2
 "assets/assets/kuran/97.json": "ad3097cd5c85d11052a53630147cb85f",
 "assets/assets/kuran/98.json": "3cd2ff87dc6c4edeeac83212b87bd87b",
 "assets/assets/kuran/99.json": "b9b385dd9381af8744a3564396bb879f",
+"assets/assets/videolar/BENI_OKU.txt": "6cda76f750668b4864050406188c931e",
 "assets/FontManifest.json": "9ba7641b64bcd324e312bc34c2f69e0d",
-"assets/fonts/MaterialIcons-Regular.otf": "5f89ce15ffec6239d5a7dd295a9302df",
-"assets/NOTICES": "f67559fff6a2ae09e725f530016e6108",
+"assets/fonts/MaterialIcons-Regular.otf": "263d9fc79fc00710f6b594535f2ab1d4",
+"assets/NOTICES": "3b8179cbac6e4742af09b7afd1d1a0b7",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": "33b7d9392238c04c131b6ce224e13711",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
 "canvaskit/canvaskit.js": "86e461cf471c1640fd2b461ece4589df",
@@ -152,16 +155,16 @@ const RESOURCES = {"assets/AssetManifest.bin": "debb090b459958d0122b5a395d24fca2
 "canvaskit/skwasm_st.wasm": "56c3973560dfcbf28ce47cebe40f3206",
 "favicon.png": "5dcef449791fa27946b3d35ad8803796",
 "flutter.js": "76f08d47ff9f5715220992f993002504",
-"flutter_bootstrap.js": "2120e8d04fd78dc529600a169aa7aef5",
+"flutter_bootstrap.js": "d9ccc58e060a98f49ea42150bef8e4ba",
 "icons/Icon-192.png": "ac9a721a12bbc803b44f645561ecb1e1",
 "icons/Icon-512.png": "96e752610906ba2a93c65f8abe1645f1",
 "icons/Icon-maskable-192.png": "c457ef57daa1d16f64b27b786ec2ea3c",
 "icons/Icon-maskable-512.png": "301a7604d45b3e739efc881eb04896ea",
 "index.html": "47a3bf9e00593e5f76c6b5b63a54c015",
 "/": "47a3bf9e00593e5f76c6b5b63a54c015",
-"main.dart.js": "ad9773cc960a82797289c940fa8e4087",
+"main.dart.js": "d7b5ecfbfb14dc5315bc840da9c37457",
 "manifest.json": "15c5f5ca5cf43ff591777d0b911ebb5b",
-"version.json": "494988efd534a8b5491c557af364d6ae"};
+"version.json": "731aa663271b2a346e089ec0d90ee0ac"};
 // The application shell files that are downloaded before a service worker can
 // start.
 const CORE = ["main.dart.js",

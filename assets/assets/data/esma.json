@@ -1,0 +1,497 @@
+[
+ {
+  "arapca": "اللَّهُ",
+  "ad": "Allah",
+  "anlam": "Bütün isim ve sıfatları kendinde toplayan yüce Yaratıcı"
+ },
+ {
+  "arapca": "الرَّحْمَٰنُ",
+  "ad": "er-Rahmân",
+  "anlam": "Bütün yaratılmışlara merhamet eden"
+ },
+ {
+  "arapca": "الرَّحِيمُ",
+  "ad": "er-Rahîm",
+  "anlam": "Çok merhametli, müminlere nimet veren"
+ },
+ {
+  "arapca": "الْمَلِكُ",
+  "ad": "el-Melik",
+  "anlam": "Her şeyin sahibi ve hükümdarı"
+ },
+ {
+  "arapca": "الْقُدُّوسُ",
+  "ad": "el-Kuddûs",
+  "anlam": "Her türlü eksiklikten uzak"
+ },
+ {
+  "arapca": "السَّلَامُ",
+  "ad": "es-Selâm",
+  "anlam": "Esenlik veren"
+ },
+ {
+  "arapca": "الْمُؤْمِنُ",
+  "ad": "el-Mü'min",
+  "anlam": "Güven veren, vaadine güvenilen"
+ },
+ {
+  "arapca": "الْمُهَيْمِنُ",
+  "ad": "el-Müheymin",
+  "anlam": "Her şeyi görüp gözeten"
+ },
+ {
+  "arapca": "الْعَزِيزُ",
+  "ad": "el-Azîz",
+  "anlam": "Yenilmeyen, üstün ve güçlü olan"
+ },
+ {
+  "arapca": "الْجَبَّارُ",
+  "ad": "el-Cebbâr",
+  "anlam": "Dilediğini yapan, eksikleri onaran"
+ },
+ {
+  "arapca": "الْمُتَكَبِّرُ",
+  "ad": "el-Mütekebbir",
+  "anlam": "Büyüklüğü eşsiz olan"
+ },
+ {
+  "arapca": "الْخَالِقُ",
+  "ad": "el-Hâlık",
+  "anlam": "Yaratan"
+ },
+ {
+  "arapca": "الْبَارِئُ",
+  "ad": "el-Bâri'",
+  "anlam": "Kusursuz ve uyumlu yaratan"
+ },
+ {
+  "arapca": "الْمُصَوِّرُ",
+  "ad": "el-Musavvir",
+  "anlam": "Her şeye şekil ve özellik veren"
+ },
+ {
+  "arapca": "الْغَفَّارُ",
+  "ad": "el-Gaffâr",
+  "anlam": "Günahları çokça bağışlayan"
+ },
+ {
+  "arapca": "الْقَهَّارُ",
+  "ad": "el-Kahhâr",
+  "anlam": "Her şeye üstün gelen"
+ },
+ {
+  "arapca": "الْوَهَّابُ",
+  "ad": "el-Vehhâb",
+  "anlam": "Karşılıksız ve bol bol veren"
+ },
+ {
+  "arapca": "الرَّزَّاقُ",
+  "ad": "er-Rezzâk",
+  "anlam": "Rızık veren"
+ },
+ {
+  "arapca": "الْفَتَّاحُ",
+  "ad": "el-Fettâh",
+  "anlam": "Hayır kapılarını açan"
+ },
+ {
+  "arapca": "الْعَلِيمُ",
+  "ad": "el-Alîm",
+  "anlam": "Her şeyi hakkıyla bilen"
+ },
+ {
+  "arapca": "الْقَابِضُ",
+  "ad": "el-Kâbıd",
+  "anlam": "Dilediğine daraltan"
+ },
+ {
+  "arapca": "الْبَاسِطُ",
+  "ad": "el-Bâsıt",
+  "anlam": "Dilediğine genişlik veren"
+ },
+ {
+  "arapca": "الْخَافِضُ",
+  "ad": "el-Hâfıd",
+  "anlam": "Alçaltan"
+ },
+ {
+  "arapca": "الرَّافِعُ",
+  "ad": "er-Râfi'",
+  "anlam": "Yükselten"
+ },
+ {
+  "arapca": "الْمُعِزُّ",
+  "ad": "el-Muiz",
+  "anlam": "İzzet ve şeref veren"
+ },
+ {
+  "arapca": "الْمُذِلُّ",
+  "ad": "el-Müzil",
+  "anlam": "Dilediğini zelil kılan"
+ },
+ {
+  "arapca": "السَّمِيعُ",
+  "ad": "es-Semî'",
+  "anlam": "Her şeyi işiten"
+ },
+ {
+  "arapca": "الْبَصِيرُ",
+  "ad": "el-Basîr",
+  "anlam": "Her şeyi gören"
+ },
+ {
+  "arapca": "الْحَكَمُ",
+  "ad": "el-Hakem",
+  "anlam": "Hüküm veren"
+ },
+ {
+  "arapca": "الْعَدْلُ",
+  "ad": "el-Adl",
+  "anlam": "Mutlak adalet sahibi"
+ },
+ {
+  "arapca": "اللَّطِيفُ",
+  "ad": "el-Latîf",
+  "anlam": "Lütfeden, en ince şeyleri bilen"
+ },
+ {
+  "arapca": "الْخَبِيرُ",
+  "ad": "el-Habîr",
+  "anlam": "Her şeyden haberdar olan"
+ },
+ {
+  "arapca": "الْحَلِيمُ",
+  "ad": "el-Halîm",
+  "anlam": "Cezalandırmada acele etmeyen"
+ },
+ {
+  "arapca": "الْعَظِيمُ",
+  "ad": "el-Azîm",
+  "anlam": "Pek yüce, pek büyük"
+ },
+ {
+  "arapca": "الْغَفُورُ",
+  "ad": "el-Gafûr",
+  "anlam": "Çok bağışlayan"
+ },
+ {
+  "arapca": "الشَّكُورُ",
+  "ad": "eş-Şekûr",
+  "anlam": "Az iyiliğe çok karşılık veren"
+ },
+ {
+  "arapca": "الْعَلِيُّ",
+  "ad": "el-Aliyy",
+  "anlam": "Çok yüce"
+ },
+ {
+  "arapca": "الْكَبِيرُ",
+  "ad": "el-Kebîr",
+  "anlam": "Pek büyük"
+ },
+ {
+  "arapca": "الْحَفِيظُ",
+  "ad": "el-Hafîz",
+  "anlam": "Koruyup gözeten"
+ },
+ {
+  "arapca": "الْمُقِيتُ",
+  "ad": "el-Mukît",
+  "anlam": "Her canlının rızkını veren"
+ },
+ {
+  "arapca": "الْحَسِيبُ",
+  "ad": "el-Hasîb",
+  "anlam": "Hesaba çeken, kullarına yeten"
+ },
+ {
+  "arapca": "الْجَلِيلُ",
+  "ad": "el-Celîl",
+  "anlam": "Azamet ve ululuk sahibi"
+ },
+ {
+  "arapca": "الْكَرِيمُ",
+  "ad": "el-Kerîm",
+  "anlam": "Çok cömert"
+ },
+ {
+  "arapca": "الرَّقِيبُ",
+  "ad": "er-Rakîb",
+  "anlam": "Her an gözetleyen"
+ },
+ {
+  "arapca": "الْمُجِيبُ",
+  "ad": "el-Mücîb",
+  "anlam": "Dualara karşılık veren"
+ },
+ {
+  "arapca": "الْوَاسِعُ",
+  "ad": "el-Vâsi'",
+  "anlam": "İlmi ve rahmeti her şeyi kuşatan"
+ },
+ {
+  "arapca": "الْحَكِيمُ",
+  "ad": "el-Hakîm",
+  "anlam": "Her işi hikmetli olan"
+ },
+ {
+  "arapca": "الْوَدُودُ",
+  "ad": "el-Vedûd",
+  "anlam": "Çok seven ve sevilen"
+ },
+ {
+  "arapca": "الْمَجِيدُ",
+  "ad": "el-Mecîd",
+  "anlam": "Şanı yüce ve şerefli"
+ },
+ {
+  "arapca": "الْبَاعِثُ",
+  "ad": "el-Bâis",
+  "anlam": "Ölüleri dirilten"
+ },
+ {
+  "arapca": "الشَّهِيدُ",
+  "ad": "eş-Şehîd",
+  "anlam": "Her şeye şahit olan"
+ },
+ {
+  "arapca": "الْحَقُّ",
+  "ad": "el-Hak",
+  "anlam": "Varlığı gerçek olan"
+ },
+ {
+  "arapca": "الْوَكِيلُ",
+  "ad": "el-Vekîl",
+  "anlam": "Güvenilip dayanılan"
+ },
+ {
+  "arapca": "الْقَوِيُّ",
+  "ad": "el-Kaviyy",
+  "anlam": "Çok güçlü"
+ },
+ {
+  "arapca": "الْمَتِينُ",
+  "ad": "el-Metîn",
+  "anlam": "Gücü sarsılmaz"
+ },
+ {
+  "arapca": "الْوَلِيُّ",
+  "ad": "el-Veliyy",
+  "anlam": "Müminlerin dostu ve yardımcısı"
+ },
+ {
+  "arapca": "الْحَمِيدُ",
+  "ad": "el-Hamîd",
+  "anlam": "Övülmeye layık olan"
+ },
+ {
+  "arapca": "الْمُحْصِي",
+  "ad": "el-Muhsî",
+  "anlam": "Her şeyin sayısını bilen"
+ },
+ {
+  "arapca": "الْمُبْدِئُ",
+  "ad": "el-Mübdi'",
+  "anlam": "İlk kez, örneksiz yaratan"
+ },
+ {
+  "arapca": "الْمُعِيدُ",
+  "ad": "el-Muîd",
+  "anlam": "Yeniden yaratan"
+ },
+ {
+  "arapca": "الْمُحْيِي",
+  "ad": "el-Muhyî",
+  "anlam": "Hayat veren"
+ },
+ {
+  "arapca": "الْمُمِيتُ",
+  "ad": "el-Mümît",
+  "anlam": "Ölümü yaratan"
+ },
+ {
+  "arapca": "الْحَيُّ",
+  "ad": "el-Hayy",
+  "anlam": "Ezelî ve ebedî hayat sahibi"
+ },
+ {
+  "arapca": "الْقَيُّومُ",
+  "ad": "el-Kayyûm",
+  "anlam": "Her şeyi ayakta tutan"
+ },
+ {
+  "arapca": "الْوَاجِدُ",
+  "ad": "el-Vâcid",
+  "anlam": "Hiçbir şeye muhtaç olmayan"
+ },
+ {
+  "arapca": "الْمَاجِدُ",
+  "ad": "el-Mâcid",
+  "anlam": "Şanı büyük, keremi bol"
+ },
+ {
+  "arapca": "الْوَاحِدُ",
+  "ad": "el-Vâhid",
+  "anlam": "Tek olan"
+ },
+ {
+  "arapca": "الصَّمَدُ",
+  "ad": "es-Samed",
+  "anlam": "Herkesin muhtaç olduğu, kendisi muhtaç olmayan"
+ },
+ {
+  "arapca": "الْقَادِرُ",
+  "ad": "el-Kâdir",
+  "anlam": "Her şeye gücü yeten"
+ },
+ {
+  "arapca": "الْمُقْتَدِرُ",
+  "ad": "el-Muktedir",
+  "anlam": "Her şeye üstün kudret sahibi"
+ },
+ {
+  "arapca": "الْمُقَدِّمُ",
+  "ad": "el-Mukaddim",
+  "anlam": "Dilediğini öne alan"
+ },
+ {
+  "arapca": "الْمُؤَخِّرُ",
+  "ad": "el-Muahhir",
+  "anlam": "Dilediğini geriye bırakan"
+ },
+ {
+  "arapca": "الْأَوَّلُ",
+  "ad": "el-Evvel",
+  "anlam": "Varlığının başlangıcı olmayan"
+ },
+ {
+  "arapca": "الْآخِرُ",
+  "ad": "el-Âhir",
+  "anlam": "Varlığının sonu olmayan"
+ },
+ {
+  "arapca": "الظَّاهِرُ",
+  "ad": "ez-Zâhir",
+  "anlam": "Varlığı apaçık olan"
+ },
+ {
+  "arapca": "الْبَاطِنُ",
+  "ad": "el-Bâtın",
+  "anlam": "Zâtı duyularla kavranamayan"
+ },
+ {
+  "arapca": "الْوَالِي",
+  "ad": "el-Vâlî",
+  "anlam": "Kâinatı yöneten"
+ },
+ {
+  "arapca": "الْمُتَعَالِي",
+  "ad": "el-Müteâlî",
+  "anlam": "Her şeyden yüce olan"
+ },
+ {
+  "arapca": "الْبَرُّ",
+  "ad": "el-Berr",
+  "anlam": "İyiliği ve ihsanı bol"
+ },
+ {
+  "arapca": "التَّوَّابُ",
+  "ad": "et-Tevvâb",
+  "anlam": "Tövbeleri çok kabul eden"
+ },
+ {
+  "arapca": "الْمُنْتَقِمُ",
+  "ad": "el-Müntakım",
+  "anlam": "Suçluları cezalandıran"
+ },
+ {
+  "arapca": "الْعَفُوُّ",
+  "ad": "el-Afüvv",
+  "anlam": "Çok affeden"
+ },
+ {
+  "arapca": "الرَّءُوفُ",
+  "ad": "er-Raûf",
+  "anlam": "Çok şefkatli"
+ },
+ {
+  "arapca": "مَالِكُ الْمُلْكِ",
+  "ad": "Mâlikü'l-mülk",
+  "anlam": "Mülkün gerçek sahibi"
+ },
+ {
+  "arapca": "ذُو الْجَلَالِ وَالْإِكْرَامِ",
+  "ad": "Zü'l-celâli ve'l-ikrâm",
+  "anlam": "Ululuk ve ikram sahibi"
+ },
+ {
+  "arapca": "الْمُقْسِطُ",
+  "ad": "el-Muksit",
+  "anlam": "Adaletle hükmeden"
+ },
+ {
+  "arapca": "الْجَامِعُ",
+  "ad": "el-Câmi'",
+  "anlam": "Bir araya toplayan"
+ },
+ {
+  "arapca": "الْغَنِيُّ",
+  "ad": "el-Ganiyy",
+  "anlam": "Hiçbir şeye ihtiyacı olmayan"
+ },
+ {
+  "arapca": "الْمُغْنِي",
+  "ad": "el-Muğnî",
+  "anlam": "Dilediğini zengin kılan"
+ },
+ {
+  "arapca": "الْمَانِعُ",
+  "ad": "el-Mâni'",
+  "anlam": "Dilediğine engel olan"
+ },
+ {
+  "arapca": "الضَّارُّ",
+  "ad": "ed-Dârr",
+  "anlam": "Zararı da hikmetiyle yaratan"
+ },
+ {
+  "arapca": "النَّافِعُ",
+  "ad": "en-Nâfi'",
+  "anlam": "Fayda veren"
+ },
+ {
+  "arapca": "النُّورُ",
+  "ad": "en-Nûr",
+  "anlam": "Âlemleri aydınlatan"
+ },
+ {
+  "arapca": "الْهَادِي",
+  "ad": "el-Hâdî",
+  "anlam": "Doğru yola ileten"
+ },
+ {
+  "arapca": "الْبَدِيعُ",
+  "ad": "el-Bedî'",
+  "anlam": "Eşi ve örneği olmayan, eşsiz yaratan"
+ },
+ {
+  "arapca": "الْبَاقِي",
+  "ad": "el-Bâkî",
+  "anlam": "Varlığı sürekli olan"
+ },
+ {
+  "arapca": "الْوَارِثُ",
+  "ad": "el-Vâris",
+  "anlam": "Her şeyin son sahibi"
+ },
+ {
+  "arapca": "الرَّشِيدُ",
+  "ad": "er-Reşîd",
+  "anlam": "Doğru yolu gösteren"
+ },
+ {
+  "arapca": "الصَّبُورُ",
+  "ad": "es-Sabûr",
+  "anlam": "Çok sabırlı"
+ }
+]

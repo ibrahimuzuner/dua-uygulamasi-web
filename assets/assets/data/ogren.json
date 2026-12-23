@@ -1,0 +1,1001 @@
+{
+ "harfler": [
+  {
+   "harf": "ا",
+   "ad": "Elif",
+   "okunus": [
+    "e",
+    "i",
+    "ü"
+   ],
+   "tur": "ince",
+   "mahrec": "Boğazın en altından çıkar. Harekesizken kendi sesi yoktur, önündeki harfi uzatır.",
+   "bitisir": false,
+   "ornek": "أَحَدٌ",
+   "ornekSes": "k:112:1:4"
+  },
+  {
+   "harf": "ب",
+   "ad": "Be",
+   "okunus": [
+    "be",
+    "bi",
+    "bü"
+   ],
+   "tur": "ince",
+   "mahrec": "İki dudağın birbirine kapanmasıyla çıkar. Türkçedeki b gibidir.",
+   "bitisir": true,
+   "ornek": "بِسۡمِ",
+   "ornekSes": "k:1:1:1"
+  },
+  {
+   "harf": "ت",
+   "ad": "Te",
+   "okunus": [
+    "te",
+    "ti",
+    "tü"
+   ],
+   "tur": "ince",
+   "mahrec": "Dil ucu üst ön dişlerin dibine değer. Türkçedeki ince t gibidir.",
+   "bitisir": true,
+   "ornek": "تَبَّتۡ",
+   "ornekSes": "k:111:1:1"
+  },
+  {
+   "harf": "ث",
+   "ad": "Se",
+   "okunus": [
+    "se",
+    "si",
+    "sü"
+   ],
+   "tur": "peltek",
+   "mahrec": "Dil ucu üst ön dişlerin ucuna hafifçe değer. Peltek s'dir, İngilizce \"think\" kelimesinin başındaki sese benzer.",
+   "bitisir": true,
+   "ornek": "ثَقُلَتۡ",
+   "ornekSes": "k:101:6:3"
+  },
+  {
+   "harf": "ج",
+   "ad": "Cim",
+   "okunus": [
+    "ce",
+    "ci",
+    "cü"
+   ],
+   "tur": "ince",
+   "mahrec": "Dilin ortası üst damağa değer. Türkçedeki c gibidir.",
+   "bitisir": true,
+   "ornek": "جَآءَ",
+   "ornekSes": "k:110:1:2"
+  },
+  {
+   "harf": "ح",
+   "ad": "Ha",
+   "okunus": [
+    "ha",
+    "hi",
+    "hu"
+   ],
+   "tur": "ince",
+   "mahrec": "Boğazın ortasından, hırıltısız ve bol nefesle çıkar. Cama hohlar gibi okunur.",
+   "bitisir": true,
+   "ornek": "حَسَدَ",
+   "ornekSes": "k:113:5:5"
+  },
+  {
+   "harf": "خ",
+   "ad": "Hı",
+   "okunus": [
+    "ha",
+    "hı",
+    "hu"
+   ],
+   "tur": "kalın",
+   "mahrec": "Boğazın ağza en yakın yerinden, hırıltıyla çıkar.",
+   "bitisir": true,
+   "ornek": "خَلَقَ",
+   "ornekSes": "k:96:1:5"
+  },
+  {
+   "harf": "د",
+   "ad": "Dal",
+   "okunus": [
+    "de",
+    "di",
+    "dü"
+   ],
+   "tur": "ince",
+   "mahrec": "Dil ucu üst ön dişlerin dibine değer. Türkçedeki d gibidir.",
+   "bitisir": false,
+   "ornek": "دِينِ",
+   "ornekSes": "k:109:6:4"
+  },
+  {
+   "harf": "ذ",
+   "ad": "Zel",
+   "okunus": [
+    "ze",
+    "zi",
+    "zü"
+   ],
+   "tur": "peltek",
+   "mahrec": "Dil ucu üst ön dişlerin ucuna hafifçe değer. Peltek z'dir, İngilizce \"this\" kelimesinin başındaki sese benzer.",
+   "bitisir": false,
+   "ornek": "ذَٰلِكَ",
+   "ornekSes": "k:78:39:1"
+  },
+  {
+   "harf": "ر",
+   "ad": "Ra",
+   "okunus": [
+    "ra",
+    "ri",
+    "ru"
+   ],
+   "tur": "değişken",
+   "mahrec": "Dil ucu üst damağın ön kısmına değer. Üstün ve ötrede kalın, esrede ince okunur.",
+   "bitisir": false,
+   "ornek": "رَبِّ",
+   "ornekSes": "k:1:2:3"
+  },
+  {
+   "harf": "ز",
+   "ad": "Ze",
+   "okunus": [
+    "ze",
+    "zi",
+    "zü"
+   ],
+   "tur": "ince",
+   "mahrec": "Dil ucu ön dişlere yaklaşır, ses aradan sızar. Türkçedeki z gibidir.",
+   "bitisir": false,
+   "ornek": "زُرۡتُمُ",
+   "ornekSes": "k:102:2:2"
+  },
+  {
+   "harf": "س",
+   "ad": "Sin",
+   "okunus": [
+    "se",
+    "si",
+    "sü"
+   ],
+   "tur": "ince",
+   "mahrec": "Dil ucu ön dişlere yaklaşır, ses aradan sızar. Türkçedeki ince s gibidir.",
+   "bitisir": true,
+   "ornek": "سَلَٰمٌ",
+   "ornekSes": "k:97:5:1"
+  },
+  {
+   "harf": "ش",
+   "ad": "Şın",
+   "okunus": [
+    "şe",
+    "şi",
+    "şü"
+   ],
+   "tur": "ince",
+   "mahrec": "Dilin ortası üst damağa yaklaşır. Türkçedeki ş gibidir.",
+   "bitisir": true,
+   "ornek": "شَرِّ",
+   "ornekSes": "k:113:2:2"
+  },
+  {
+   "harf": "ص",
+   "ad": "Sad",
+   "okunus": [
+    "sa",
+    "sı",
+    "su"
+   ],
+   "tur": "kalın",
+   "mahrec": "Sin ile aynı yerden çıkar, ama dilin gerisi damağa yükselir. Kalın s'dir.",
+   "bitisir": true,
+   "ornek": "صِرَٰطَ",
+   "ornekSes": "k:1:7:1"
+  },
+  {
+   "harf": "ض",
+   "ad": "Dad",
+   "okunus": [
+    "da",
+    "dı",
+    "du"
+   ],
+   "tur": "kalın",
+   "mahrec": "Dilin yan kenarı üst azı dişlerine değer. Türkçede karşılığı yoktur, bir hocadan dinleyerek öğrenilir.",
+   "bitisir": true,
+   "ornek": "ضَآلࣰّا",
+   "ornekSes": "k:93:7:2"
+  },
+  {
+   "harf": "ط",
+   "ad": "Tı",
+   "okunus": [
+    "ta",
+    "tı",
+    "tu"
+   ],
+   "tur": "kalın",
+   "mahrec": "Te ile aynı yerden çıkar, ama dilin gerisi damağa yükselir. Kalın t'dir.",
+   "bitisir": true,
+   "ornek": "طَيۡرًا",
+   "ornekSes": "k:105:3:3"
+  },
+  {
+   "harf": "ظ",
+   "ad": "Zı",
+   "okunus": [
+    "za",
+    "zı",
+    "zu"
+   ],
+   "tur": "kalın ve peltek",
+   "mahrec": "Dil ucu üst ön dişlerin ucuna değer, dilin gerisi yükselir. Kalın ve peltek z'dir.",
+   "bitisir": true,
+   "ornek": "ظَهۡرَكَ",
+   "ornekSes": "k:94:3:3"
+  },
+  {
+   "harf": "ع",
+   "ad": "Ayn",
+   "okunus": [
+    "a",
+    "i",
+    "u"
+   ],
+   "tur": "ince",
+   "mahrec": "Boğazın ortası hafifçe sıkılarak çıkar. Türkçede karşılığı yoktur.",
+   "bitisir": true,
+   "ornek": "عَلَيۡهِمۡ",
+   "ornekSes": "k:1:7:4"
+  },
+  {
+   "harf": "غ",
+   "ad": "Ğayn",
+   "okunus": [
+    "ğa",
+    "ğı",
+    "ğu"
+   ],
+   "tur": "kalın",
+   "mahrec": "Boğazın ağza en yakın yerinden, yumuşak ve hırıltılı çıkar.",
+   "bitisir": true,
+   "ornek": "غَيۡرِ",
+   "ornekSes": "k:1:7:5"
+  },
+  {
+   "harf": "ف",
+   "ad": "Fe",
+   "okunus": [
+    "fe",
+    "fi",
+    "fü"
+   ],
+   "tur": "ince",
+   "mahrec": "Üst ön dişlerin ucu alt dudağın içine değer. Türkçedeki f gibidir.",
+   "bitisir": true,
+   "ornek": "فَعَلَ",
+   "ornekSes": "k:105:1:4"
+  },
+  {
+   "harf": "ق",
+   "ad": "Kaf",
+   "okunus": [
+    "ka",
+    "kı",
+    "ku"
+   ],
+   "tur": "kalın",
+   "mahrec": "Dilin kökü üst damağa değer. Kalın k'dir.",
+   "bitisir": true,
+   "ornek": "قُلۡ",
+   "ornekSes": "k:112:1:1"
+  },
+  {
+   "harf": "ك",
+   "ad": "Kef",
+   "okunus": [
+    "ke",
+    "ki",
+    "kü"
+   ],
+   "tur": "ince",
+   "mahrec": "Kaf'ın biraz önünden çıkar. İnce k'dir, \"kedi\" kelimesindeki gibi.",
+   "bitisir": true,
+   "ornek": "كَسَبَ",
+   "ornekSes": "k:111:2:6"
+  },
+  {
+   "harf": "ل",
+   "ad": "Lâm",
+   "okunus": [
+    "le",
+    "li",
+    "lü"
+   ],
+   "tur": "ince",
+   "mahrec": "Dil ucu üst ön dişlerin etine değer. İnce l'dir. \"Allah\" kelimesinde önceki harf üstün ya da ötreliyse kalın okunur.",
+   "bitisir": true,
+   "ornek": "لَمۡ",
+   "ornekSes": "k:112:3:1"
+  },
+  {
+   "harf": "م",
+   "ad": "Mim",
+   "okunus": [
+    "me",
+    "mi",
+    "mü"
+   ],
+   "tur": "ince",
+   "mahrec": "İki dudağın kapanmasıyla çıkar. Türkçedeki m gibidir.",
+   "bitisir": true,
+   "ornek": "مَٰلِكِ",
+   "ornekSes": "k:1:4:1"
+  },
+  {
+   "harf": "ن",
+   "ad": "Nun",
+   "okunus": [
+    "ne",
+    "ni",
+    "nü"
+   ],
+   "tur": "ince",
+   "mahrec": "Dil ucu üst ön dişlerin etine değer. Türkçedeki n gibidir.",
+   "bitisir": true,
+   "ornek": "نَعۡبُدُ",
+   "ornekSes": "k:1:5:2"
+  },
+  {
+   "harf": "و",
+   "ad": "Vav",
+   "okunus": [
+    "ve",
+    "vi",
+    "vü"
+   ],
+   "tur": "ince",
+   "mahrec": "Dudaklar öne yuvarlanır, birbirine değmez. İngilizce w sesine yakındır.",
+   "bitisir": false,
+   "ornek": "وَقَبَ",
+   "ornekSes": "k:113:3:5"
+  },
+  {
+   "harf": "ه",
+   "ad": "He",
+   "okunus": [
+    "he",
+    "hi",
+    "hü"
+   ],
+   "tur": "ince",
+   "mahrec": "Boğazın en altından, hafif bir nefesle çıkar.",
+   "bitisir": true,
+   "ornek": "هُوَ",
+   "ornekSes": "k:112:1:2"
+  },
+  {
+   "harf": "ي",
+   "ad": "Ye",
+   "okunus": [
+    "ye",
+    "yi",
+    "yü"
+   ],
+   "tur": "ince",
+   "mahrec": "Dilin ortası üst damağa yaklaşır. Türkçedeki y gibidir. Kelime sonunda ve tek başına noktasız yazılabilir.",
+   "bitisir": true,
+   "ornek": "يَوۡمِ",
+   "ornekSes": "k:1:4:2"
+  }
+ ],
+ "dersler": [
+  {
+   "id": "harfler",
+   "bolum": "Elif-Bâ",
+   "baslik": "Harfleri tanıyalım",
+   "ozet": "28 harf, sesleri ve çıkış yerleri",
+   "tip": "harfler",
+   "metin": [
+    "Kur'an sağdan sola okunur ve 28 harfi vardır.",
+    "Bir harfe dokun: nasıl çıkarıldığını oku, içinde geçtiği bir Kur'an kelimesini dinle ve tekrar et."
+   ],
+   "gruplar": []
+  },
+  {
+   "id": "sekiller",
+   "bolum": "Elif-Bâ",
+   "baslik": "Harflerin yazılışı",
+   "ozet": "Başta, ortada ve sonda",
+   "tip": "sekiller",
+   "metin": [
+    "Harfler yan yana gelince birbirine bağlanır ve şekilleri biraz değişir. Noktalar harfi tanımana yardım eder. Ye harfi sonda noktasız yazılabilir.",
+    "Altı harf kendinden sonraki harfe bağlanmaz: ا د ذ ر ز و"
+   ],
+   "gruplar": []
+  },
+  {
+   "id": "harekeler",
+   "bolum": "Elif-Bâ",
+   "baslik": "Üstün, esre, ötre",
+   "ozet": "Harfleri seslendiren üç işaret",
+   "tip": "harekeler",
+   "metin": [
+    "Üstün harfin üstündeki çizgidir. İnce harflerde \"e\", kalın harflerde \"a\" sesi verir.",
+    "Esre harfin altındaki çizgidir. İnce harflerde \"i\", kalın harflerde \"ı\" sesi verir.",
+    "Ötre harfin üstündeki küçük vav şeklidir. İnce harflerde \"ü\", kalın harflerde \"u\" sesi verir."
+   ],
+   "gruplar": [
+    {
+     "baslik": "Harekeli kelimeler",
+     "aciklama": "Harfleri tek tek oku, sonra birleştir.",
+     "ornekler": [
+      {
+       "ar": "خَلَقَ",
+       "ses": "k:96:1:5",
+       "not": "ha-la-ka"
+      },
+      {
+       "ar": "كَسَبَ",
+       "ses": "k:111:2:6",
+       "not": "ke-se-be"
+      },
+      {
+       "ar": "جَمَعَ",
+       "ses": "k:104:2:2",
+       "not": "ce-me-a"
+      },
+      {
+       "ar": "فَعَلَ",
+       "ses": "k:105:1:4",
+       "not": "fe-a-le"
+      },
+      {
+       "ar": "وَقَبَ",
+       "ses": "k:113:3:5",
+       "not": "ve-ka-be"
+      },
+      {
+       "ar": "هُوَ",
+       "ses": "k:112:1:2",
+       "not": "hü-ve"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cezm",
+   "bolum": "Elif-Bâ",
+   "baslik": "Cezm (sükûn)",
+   "ozet": "Harekesiz harf nasıl okunur?",
+   "tip": "anlatim",
+   "metin": [
+    "Cezm, harfin harekesiz olduğunu gösterir. Cezimli harf kendinden önceki harfe bağlanarak okunur.",
+    "Örnek: Lâm üstün (le) ile cezimli mim (m) birleşir, \"lem\" olur."
+   ],
+   "gruplar": [
+    {
+     "baslik": "Dinle ve tekrar et",
+     "aciklama": "",
+     "ornekler": [
+      {
+       "ar": "لَمۡ",
+       "ses": "k:112:3:1",
+       "not": "lem"
+      },
+      {
+       "ar": "قُلۡ",
+       "ses": "k:112:1:1",
+       "not": "kul"
+      },
+      {
+       "ar": "نَعۡبُدُ",
+       "ses": "k:1:5:2",
+       "not": "na'-bü-dü"
+      },
+      {
+       "ar": "أَنۡعَمۡتَ",
+       "ses": "k:1:7:3",
+       "not": "en-am-te"
+      },
+      {
+       "ar": "يَوۡمِ",
+       "ses": "k:1:4:2",
+       "not": "yev-mi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "med",
+   "bolum": "Elif-Bâ",
+   "baslik": "Uzatan harfler",
+   "ozet": "Elif, vav ve ye ile uzatma",
+   "tip": "anlatim",
+   "metin": [
+    "Harekesiz elif, vav ve ye, önlerindeki harfi bir elif miktarı uzatır. Bir elif, parmağı bir kez kaldıracak kadar süredir.",
+    "Kelimenin üstündeki küçük elif de aynı şekilde uzatır."
+   ],
+   "gruplar": [
+    {
+     "baslik": "Elif ile uzatma (â)",
+     "aciklama": "Üstünlü harften sonra gelir.",
+     "ornekler": [
+      {
+       "ar": "مَا",
+       "ses": "k:90:12:3",
+       "not": "mâ"
+      },
+      {
+       "ar": "مَٰلِكِ",
+       "ses": "k:1:4:1",
+       "not": "mâ-li-ki"
+      }
+     ]
+    },
+    {
+     "baslik": "Vav ile uzatma (û)",
+     "aciklama": "Ötreli harften sonra gelir.",
+     "ornekler": [
+      {
+       "ar": "يَقُولُ",
+       "ses": "k:90:6:1",
+       "not": "ye-kû-lü"
+      },
+      {
+       "ar": "أَعُوذُ",
+       "ses": "k:114:1:2",
+       "not": "e-û-zü"
+      }
+     ]
+    },
+    {
+     "baslik": "Ye ile uzatma (î)",
+     "aciklama": "Esreli harften sonra gelir.",
+     "ornekler": [
+      {
+       "ar": "فِي",
+       "ses": "k:90:4:4",
+       "not": "fî"
+      },
+      {
+       "ar": "نَسۡتَعِينُ",
+       "ses": "k:1:5:4",
+       "not": "nes-te-î-nü"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sedde",
+   "bolum": "Elif-Bâ",
+   "baslik": "Şedde",
+   "ozet": "Bir harfi iki kere okutur",
+   "tip": "anlatim",
+   "metin": [
+    "Şeddeli harf iki kere okunur. Önce cezimliymiş gibi önceki harfe bağlanır, sonra kendi harekesiyle okunur."
+   ],
+   "gruplar": [
+    {
+     "baslik": "Dinle ve tekrar et",
+     "aciklama": "",
+     "ornekler": [
+      {
+       "ar": "رَبِّ",
+       "ses": "k:1:2:3",
+       "not": "rab-bi"
+      },
+      {
+       "ar": "إِيَّاكَ",
+       "ses": "k:1:5:1",
+       "not": "iy-yâ-ke"
+      },
+      {
+       "ar": "تَبَّتۡ",
+       "ses": "k:111:1:1",
+       "not": "teb-bet"
+      },
+      {
+       "ar": "شَرِّ",
+       "ses": "k:113:2:2",
+       "not": "şer-ri"
+      },
+      {
+       "ar": "ٱللَّهُ",
+       "ses": "k:112:2:1",
+       "not": "al-lâ-hü"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tenvin",
+   "bolum": "Elif-Bâ",
+   "baslik": "Tenvin",
+   "ozet": "İki üstün, iki esre, iki ötre",
+   "tip": "anlatim",
+   "metin": [
+    "Tenvin kelimenin sonundadır ve \"n\" sesi verir: iki üstün \"en / an\", iki esre \"in / ın\", iki ötre \"ün / un\".",
+    "İki üstünlü kelimede durulursa \"n\" okunmaz, bir elif uzatılır. İki esre ve iki ötrede durulursa harf cezimli okunur."
+   ],
+   "gruplar": [
+    {
+     "baslik": "İki üstün",
+     "aciklama": "",
+     "ornekler": [
+      {
+       "ar": "يُسۡرًا",
+       "ses": "k:94:5:4",
+       "not": "yüs-ran"
+      },
+      {
+       "ar": "مَالࣰا",
+       "ses": "k:90:6:3",
+       "not": "mâ-len"
+      }
+     ]
+    },
+    {
+     "baslik": "İki esre",
+     "aciklama": "",
+     "ornekler": [
+      {
+       "ar": "عَلَقٍ",
+       "ses": "k:96:2:4",
+       "not": "a-la-kın"
+      },
+      {
+       "ar": "كَبَدٍ",
+       "ses": "k:90:4:5",
+       "not": "ke-be-din"
+      }
+     ]
+    },
+    {
+     "baslik": "İki ötre",
+     "aciklama": "",
+     "ornekler": [
+      {
+       "ar": "سَلَٰمٌ",
+       "ses": "k:97:5:1",
+       "not": "se-lâ-mün"
+      },
+      {
+       "ar": "نَارٌ",
+       "ses": "k:101:11:1",
+       "not": "nâ-run"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eliflam",
+   "bolum": "Elif-Bâ",
+   "baslik": "Elif lâm takısı",
+   "ozet": "Lâm ne zaman okunur?",
+   "tip": "anlatim",
+   "metin": [
+    "Kelimenin başındaki elif lâm takısı iki şekilde okunur.",
+    "Önünde başka bir kelime varsa takının elifi okunmaz, doğrudan sonraki sese geçilir."
+   ],
+   "gruplar": [
+    {
+     "baslik": "Lâm okunur",
+     "aciklama": "Lâm cezimliyse açıkça okunur.",
+     "ornekler": [
+      {
+       "ar": "ٱلۡحَمۡدُ",
+       "ses": "k:1:2:1",
+       "not": "el-ham-dü"
+      },
+      {
+       "ar": "ٱلۡعُسۡرِ",
+       "ses": "k:94:5:3",
+       "not": "el-us-ri"
+      },
+      {
+       "ar": "ٱلۡيَتِيمَ",
+       "ses": "k:93:9:2",
+       "not": "el-ye-tî-me"
+      }
+     ]
+    },
+    {
+     "baslik": "Lâm okunmaz",
+     "aciklama": "Sonraki harf şeddeliyse lâm atlanır, o harf iki kere okunur.",
+     "ornekler": [
+      {
+       "ar": "ٱلرَّحۡمَٰنِ",
+       "ses": "k:1:1:3",
+       "not": "er-rah-mâ-ni"
+      },
+      {
+       "ar": "ٱلدِّينِ",
+       "ses": "k:1:4:3",
+       "not": "ed-dî-ni"
+      },
+      {
+       "ar": "ٱلصِّرَٰطَ",
+       "ses": "k:1:6:2",
+       "not": "es-sı-râ-ta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medler",
+   "bolum": "Tecvid",
+   "baslik": "Uzatma kuralları",
+   "ozet": "Ne kadar uzatılır?",
+   "tip": "anlatim",
+   "metin": [
+    "Uzatan harften sonra ne geldiğine göre uzatma süresi değişir. Uzatılacak yerlerde çoğunlukla dalgalı bir çizgi görürsün."
+   ],
+   "gruplar": [
+    {
+     "baslik": "Medd-i tabiî",
+     "aciklama": "Uzatan harften sonra hemze ya da cezim yoksa bir elif uzatılır.",
+     "ornekler": [
+      {
+       "ar": "أَعُوذُ",
+       "ses": "k:114:1:2",
+       "not": ""
+      },
+      {
+       "ar": "فِي",
+       "ses": "k:90:4:4",
+       "not": ""
+      }
+     ]
+    },
+    {
+     "baslik": "Medd-i muttasıl",
+     "aciklama": "Uzatan harf ile hemze aynı kelimedeyse dört elif uzatılır.",
+     "ornekler": [
+      {
+       "ar": "جَآءَ",
+       "ses": "a:110:1",
+       "not": "Nasr 1"
+      },
+      {
+       "ar": "ٱلسَّآئِلَ",
+       "ses": "a:93:10",
+       "not": "Duhâ 10"
+      }
+     ]
+    },
+    {
+     "baslik": "Medd-i münfasıl",
+     "aciklama": "Uzatan harf kelimenin sonunda, hemze sonraki kelimenin başındaysa dört elife kadar uzatılır.",
+     "ornekler": [
+      {
+       "ar": "إِنَّآ أَعۡطَيۡنَٰكَ",
+       "ses": "a:108:1",
+       "not": "Kevser 1"
+      },
+      {
+       "ar": "وَمَآ أَدۡرَىٰكَ",
+       "ses": "a:97:2",
+       "not": "Kadir 2"
+      }
+     ]
+    },
+    {
+     "baslik": "Medd-i lâzım",
+     "aciklama": "Uzatan harften sonra şeddeli ya da sürekli cezimli bir harf gelirse dört elif uzatılır.",
+     "ornekler": [
+      {
+       "ar": "ٱلضَّآلِّينَ",
+       "ses": "a:1:7",
+       "not": "Fâtiha 7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nunsakin",
+   "bolum": "Tecvid",
+   "baslik": "Cezimli nun ve tenvin",
+   "ozet": "İzhar, ihfa, idğam, iklab",
+   "tip": "anlatim",
+   "metin": [
+    "Cezimli nun ya da tenvinden sonra gelen harf, \"n\" sesinin nasıl okunacağını belirler."
+   ],
+   "gruplar": [
+    {
+     "baslik": "İzhar",
+     "aciklama": "Sonra ء ه ع ح غ خ gelirse \"n\" açıkça okunur.",
+     "ornekler": [
+      {
+       "ar": "نَارٌ حَامِيَةُۢ",
+       "ses": "a:101:11",
+       "not": "Kâria 11"
+      },
+      {
+       "ar": "مِّنۡ خَوۡفِۭ",
+       "ses": "a:106:4",
+       "not": "Kureyş 4"
+      }
+     ]
+    },
+    {
+     "baslik": "İhfa",
+     "aciklama": "Sonra ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك gelirse \"n\" genizden, gizlenerek okunur.",
+     "ornekler": [
+      {
+       "ar": "مِن شَرِّ",
+       "ses": "a:113:2",
+       "not": "Felak 2"
+      },
+      {
+       "ar": "مِن شَرِّ",
+       "ses": "a:114:4",
+       "not": "Nâs 4"
+      }
+     ]
+    },
+    {
+     "baslik": "İdğam-ı mea'l-gunne",
+     "aciklama": "Sonra ي م ن و gelirse \"n\" o harfe katılır ve genizden okunur.",
+     "ornekler": [
+      {
+       "ar": "حَبۡلࣱ مِّن مَّسَدِۭ",
+       "ses": "a:111:5",
+       "not": "Tebbet 5"
+      },
+      {
+       "ar": "فَمَن يَعۡمَلۡ",
+       "ses": "a:99:7",
+       "not": "Zilzâl 7"
+      }
+     ]
+    },
+    {
+     "baslik": "İdğam-ı bilâ gunne",
+     "aciklama": "Sonra ل ya da ر gelirse \"n\" o harfe katılır, genizden okunmaz.",
+     "ornekler": [
+      {
+       "ar": "وَيۡلࣱ لِّكُلِّ",
+       "ses": "a:104:1",
+       "not": "Hümeze 1"
+      },
+      {
+       "ar": "عِيشَةࣲ رَّاضِيَةࣲ",
+       "ses": "a:101:7",
+       "not": "Kâria 7"
+      }
+     ]
+    },
+    {
+     "baslik": "İklab",
+     "aciklama": "Sonra ب gelirse \"n\" sesi \"m\"ye döner ve genizden okunur.",
+     "ornekler": [
+      {
+       "ar": "لَيُنۢبَذَنَّ",
+       "ses": "a:104:4",
+       "not": "Hümeze 4"
+      },
+      {
+       "ar": "لَنَسۡفَعَۢا بِٱلنَّاصِيَةِ",
+       "ses": "a:96:15",
+       "not": "Alak 15"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kalkale",
+   "bolum": "Tecvid",
+   "baslik": "Kalkale",
+   "ozet": "Vurguyla okunan beş harf",
+   "tip": "anlatim",
+   "metin": [
+    "ق ط ب ج د harflerinden biri cezimliyse, sesi hafifçe sarsılarak kuvvetli okunur.",
+    "Bu harflerden biriyle biten kelimede durulduğunda da kalkale yapılır."
+   ],
+   "gruplar": [
+    {
+     "baslik": "Kelimenin ortasında",
+     "aciklama": "",
+     "ornekler": [
+      {
+       "ar": "لَقَدۡ خَلَقۡنَا",
+       "ses": "a:90:4",
+       "not": "Beled 4"
+      },
+      {
+       "ar": "يَقۡدِرَ",
+       "ses": "a:90:5",
+       "not": "Beled 5"
+      }
+     ]
+    },
+    {
+     "baslik": "Durunca",
+     "aciklama": "Ayetin sonunda durulunca duyulur.",
+     "ornekler": [
+      {
+       "ar": "أَحَدٌ",
+       "ses": "a:112:1",
+       "not": "İhlâs 1"
+      },
+      {
+       "ar": "ٱلۡفَلَقِ",
+       "ses": "a:113:1",
+       "not": "Felak 1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "durak",
+   "bolum": "Tecvid",
+   "baslik": "Durak işaretleri",
+   "ozet": "Nerede durulur, nerede geçilir?",
+   "tip": "isaretler",
+   "metin": [
+    "Ayetlerin içindeki küçük işaretler, nefes alıp durmak için uygun yerleri gösterir. Bu uygulamadaki Kur'an metninde şunları görürsün."
+   ],
+   "gruplar": [
+    {
+     "baslik": "",
+     "aciklama": "",
+     "ornekler": [
+      {
+       "ar": "ـۘ",
+       "ses": "",
+       "not": "Mutlaka durulur. Geçilirse anlam bozulabilir."
+      },
+      {
+       "ar": "ـۗ",
+       "ses": "",
+       "not": "Durmak daha iyidir."
+      },
+      {
+       "ar": "ـۚ",
+       "ses": "",
+       "not": "Durulabilir de geçilebilir de."
+      },
+      {
+       "ar": "ـۖ",
+       "ses": "",
+       "not": "Durulabilir, geçmek daha iyidir."
+      },
+      {
+       "ar": "ـۛ",
+       "ses": "",
+       "not": "Birbirine yakın iki yerde bulunur. Birinde durulursa diğerinde durulmaz."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sureler": [
+  1,
+  108,
+  112,
+  103,
+  110,
+  109,
+  113,
+  114,
+  111,
+  107,
+  106,
+  105
+ ]
+}
