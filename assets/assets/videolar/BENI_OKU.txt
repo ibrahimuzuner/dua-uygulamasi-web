@@ -1,0 +1,6 @@
+Akista gorunmesini istedigin dikey (1080x1920) mp4 videolari bu klasore koy.
+Ornek: "ayet video" uygulamasinin "videolar" klasorundeki dosyalar.
+
+Kod degistirmeye gerek yok. Videolari koyduktan sonra derle.bat ile yeni APK al;
+uygulama buradaki butun mp4 dosyalarini kendiliginden akisa ekler.
+Her video uygulamanin boyutunu kendi boyutu kadar buyutur (tanesi yaklasik 2 MB).
