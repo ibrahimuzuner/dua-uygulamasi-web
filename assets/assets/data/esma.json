@@ -2,496 +2,788 @@
  {
   "arapca": "اللَّهُ",
   "ad": "Allah",
-  "anlam": "Bütün isim ve sıfatları kendinde toplayan yüce Yaratıcı"
+  "anlam": "Bütün isim ve sıfatları kendinde toplayan yüce Yaratıcı",
+  "aciklama": "Yüce Rabbimizin özel adıdır. Diğer bütün güzel isimlerin anlamını içinde toplar.",
+  "dua": "Yâ Allah! Yalnız sana kulluk eder, yalnız senden yardım dileriz. Kalbimizi sana bağla, bizi sensiz bırakma.",
+  "ayet": "20:14"
  },
  {
   "arapca": "الرَّحْمَٰنُ",
   "ad": "er-Rahmân",
-  "anlam": "Bütün yaratılmışlara merhamet eden"
+  "anlam": "Bütün yaratılmışlara merhamet eden",
+  "aciklama": "Rahmeti her şeyi kuşatır. İnanan inanmayan ayırmadan bütün canlılara nimet verir.",
+  "dua": "Yâ Rahmân! Rahmetinle bizi kuşat. Kalbimize merhamet ver, bizi yarattıklarına şefkatli eyle.",
+  "ayet": "55:1"
  },
  {
   "arapca": "الرَّحِيمُ",
   "ad": "er-Rahîm",
-  "anlam": "Çok merhametli, müminlere nimet veren"
+  "anlam": "Çok merhametli, müminlere nimet veren",
+  "aciklama": "İnanan kullarına özel merhamet gösterir, âhirette onları nimetleriyle sevindirir.",
+  "dua": "Yâ Rahîm! Dünyada ve âhirette bize merhamet et. Bizi rahmetinden ümit kesenlerden eyleme.",
+  "ayet": "2:163"
  },
  {
   "arapca": "الْمَلِكُ",
   "ad": "el-Melik",
-  "anlam": "Her şeyin sahibi ve hükümdarı"
+  "anlam": "Her şeyin sahibi ve hükümdarı",
+  "aciklama": "Bütün âlemlerin gerçek hükümdarıdır. Her şey O'nun mülküdür ve O'nun emrindedir.",
+  "dua": "Yâ Melik! Mülk senindir. Bizi senden başkasına boyun eğmek zorunda bırakma.",
+  "ayet": "62:1"
  },
  {
   "arapca": "الْقُدُّوسُ",
   "ad": "el-Kuddûs",
-  "anlam": "Her türlü eksiklikten uzak"
+  "anlam": "Her türlü eksiklikten uzak",
+  "aciklama": "Her türlü kusurdan, eksiklikten ve benzerlikten uzaktır; tertemizdir.",
+  "dua": "Yâ Kuddûs! Kalbimizi kötü duygulardan, dilimizi kötü sözden arındır.",
+  "ayet": "59:23"
  },
  {
   "arapca": "السَّلَامُ",
   "ad": "es-Selâm",
-  "anlam": "Esenlik veren"
+  "anlam": "Esenlik veren",
+  "aciklama": "Her eksiklikten uzaktır; kullarına esenlik ve güven verir.",
+  "dua": "Yâ Selâm! Selâm sensin, esenlik sendendir. Evimize, kalbimize ve ülkemize huzur ver.",
+  "ayet": "59:23"
  },
  {
   "arapca": "الْمُؤْمِنُ",
   "ad": "el-Mü'min",
-  "anlam": "Güven veren, vaadine güvenilen"
+  "anlam": "Güven veren, vaadine güvenilen",
+  "aciklama": "Kullarına güven verir, sözünden dönmez; kalplere iman bağışlar.",
+  "dua": "Yâ Mü'min! İmanımızı güçlendir, korkularımızdan bizi emin kıl.",
+  "ayet": "59:23"
  },
  {
   "arapca": "الْمُهَيْمِنُ",
   "ad": "el-Müheymin",
-  "anlam": "Her şeyi görüp gözeten"
+  "anlam": "Her şeyi görüp gözeten",
+  "aciklama": "Her şeyi görür, gözetir ve korur; hiçbir şey O'nun gözetiminin dışında kalmaz.",
+  "dua": "Yâ Müheymin! Bizi ve sevdiklerimizi koruman altına al.",
+  "ayet": "59:23"
  },
  {
   "arapca": "الْعَزِيزُ",
   "ad": "el-Azîz",
-  "anlam": "Yenilmeyen, üstün ve güçlü olan"
+  "anlam": "Yenilmeyen, üstün ve güçlü olan",
+  "aciklama": "Güçlüdür, hiçbir şey O'nu yenemez. Üstünlük ve şeref O'na aittir.",
+  "dua": "Yâ Azîz! Bizi sana itaatle şereflendir, kimsenin önünde küçük düşürme.",
+  "ayet": "3:6"
  },
  {
   "arapca": "الْجَبَّارُ",
   "ad": "el-Cebbâr",
-  "anlam": "Dilediğini yapan, eksikleri onaran"
+  "anlam": "Dilediğini yapan, eksikleri onaran",
+  "aciklama": "Dilediğini mutlaka yerine getirir; kırılanı onarır, eksik olanı tamamlar.",
+  "dua": "Yâ Cebbâr! Kırık gönüllerimizi onar, eksiklerimizi tamamla.",
+  "ayet": "59:23"
  },
  {
   "arapca": "الْمُتَكَبِّرُ",
   "ad": "el-Mütekebbir",
-  "anlam": "Büyüklüğü eşsiz olan"
+  "anlam": "Büyüklüğü eşsiz olan",
+  "aciklama": "Büyüklük yalnız O'na yakışır. O'nun karşısında her şey küçüktür.",
+  "dua": "Yâ Mütekebbir! Büyüklük yalnız sana yakışır. Bizi kibirden koru, alçak gönüllü eyle.",
+  "ayet": "59:23"
  },
  {
   "arapca": "الْخَالِقُ",
   "ad": "el-Hâlık",
-  "anlam": "Yaratan"
+  "anlam": "Yaratan",
+  "aciklama": "Her şeyi yoktan yaratır; yarattığına ölçü ve düzen verir.",
+  "dua": "Yâ Hâlık! Bizi güzel yarattın, ahlâkımızı da güzelleştir.",
+  "ayet": "59:24"
  },
  {
   "arapca": "الْبَارِئُ",
   "ad": "el-Bâri'",
-  "anlam": "Kusursuz ve uyumlu yaratan"
+  "anlam": "Kusursuz ve uyumlu yaratan",
+  "aciklama": "Yarattığını kusursuz ve birbiriyle uyumlu yaratır.",
+  "dua": "Yâ Bâri'! Bedenimize sağlık, işlerimize düzen ver.",
+  "ayet": "59:24"
  },
  {
   "arapca": "الْمُصَوِّرُ",
   "ad": "el-Musavvir",
-  "anlam": "Her şeye şekil ve özellik veren"
+  "anlam": "Her şeye şekil ve özellik veren",
+  "aciklama": "Her varlığa kendine özgü bir şekil ve görünüş verir.",
+  "dua": "Yâ Musavvir! Suretimizi güzel yarattığın gibi içimizi de güzelleştir.",
+  "ayet": "59:24"
  },
  {
   "arapca": "الْغَفَّارُ",
   "ad": "el-Gaffâr",
-  "anlam": "Günahları çokça bağışlayan"
+  "anlam": "Günahları çokça bağışlayan",
+  "aciklama": "Kul ne kadar günaha düşerse düşsün, tövbe edeni tekrar tekrar bağışlar.",
+  "dua": "Yâ Gaffâr! Bildiğimiz ve bilmediğimiz günahlarımızı bağışla, ayıplarımızı ört.",
+  "ayet": "71:10"
  },
  {
   "arapca": "الْقَهَّارُ",
   "ad": "el-Kahhâr",
-  "anlam": "Her şeye üstün gelen"
+  "anlam": "Her şeye üstün gelen",
+  "aciklama": "Her şey O'nun gücü altındadır; hiçbir güç O'na karşı duramaz.",
+  "dua": "Yâ Kahhâr! Nefsimizin kötü isteklerine yenilmekten bizi koru.",
+  "ayet": "39:4"
  },
  {
   "arapca": "الْوَهَّابُ",
   "ad": "el-Vehhâb",
-  "anlam": "Karşılıksız ve bol bol veren"
+  "anlam": "Karşılıksız ve bol bol veren",
+  "aciklama": "Karşılık beklemeden, bol bol bağışta bulunur.",
+  "dua": "Yâ Vehhâb! Katından bize rahmet bağışla. Hayırlı evlat, hayırlı ilim ve huzur ver.",
+  "ayet": "3:8"
  },
  {
   "arapca": "الرَّزَّاقُ",
   "ad": "er-Rezzâk",
-  "anlam": "Rızık veren"
+  "anlam": "Rızık veren",
+  "aciklama": "Bütün canlıların rızkını yaratır ve onlara ulaştırır.",
+  "dua": "Yâ Rezzâk! Bize helâl, bol ve bereketli rızık ver. Kimseyi rızkıyla sınama.",
+  "ayet": "51:58"
  },
  {
   "arapca": "الْفَتَّاحُ",
   "ad": "el-Fettâh",
-  "anlam": "Hayır kapılarını açan"
+  "anlam": "Hayır kapılarını açan",
+  "aciklama": "Kapalı kapıları açar, zorlukları kolaylaştırır, hak ile hükmeder.",
+  "dua": "Yâ Fettâh! Bize hayır kapılarını aç, zor işlerimizi kolaylaştır.",
+  "ayet": "34:26"
  },
  {
   "arapca": "الْعَلِيمُ",
   "ad": "el-Alîm",
-  "anlam": "Her şeyi hakkıyla bilen"
+  "anlam": "Her şeyi hakkıyla bilen",
+  "aciklama": "Gizliyi açığı, geçmişi geleceği, her şeyi eksiksiz bilir.",
+  "dua": "Yâ Alîm! Bize faydalı ilim öğret, öğrendiğimizle yaşamayı nasip et.",
+  "ayet": "2:32"
  },
  {
   "arapca": "الْقَابِضُ",
   "ad": "el-Kâbıd",
-  "anlam": "Dilediğine daraltan"
+  "anlam": "Dilediğine daraltan",
+  "aciklama": "Rızkı ve gönülleri hikmetiyle daraltır; daralma da bir imtihandır.",
+  "dua": "Yâ Kâbıd! Darlık zamanında bize sabır ver, kalbimizi daraltma.",
+  "ayet": "2:245"
  },
  {
   "arapca": "الْبَاسِطُ",
   "ad": "el-Bâsıt",
-  "anlam": "Dilediğine genişlik veren"
+  "anlam": "Dilediğine genişlik veren",
+  "aciklama": "Rızkı, ömrü ve gönülleri dilediği gibi genişletir.",
+  "dua": "Yâ Bâsıt! Gönlümüze ferahlık, rızkımıza genişlik ver.",
+  "ayet": "2:245"
  },
  {
   "arapca": "الْخَافِضُ",
   "ad": "el-Hâfıd",
-  "anlam": "Alçaltan"
+  "anlam": "Alçaltan",
+  "aciklama": "Kibirleneni ve zulmedeni alçaltır; kimin alçalacağını adaletiyle belirler.",
+  "dua": "Yâ Hâfıd! Bizi, kötülüğü yüzünden alçalanlardan eyleme."
  },
  {
   "arapca": "الرَّافِعُ",
   "ad": "er-Râfi'",
-  "anlam": "Yükselten"
+  "anlam": "Yükselten",
+  "aciklama": "İman ve ilim sahiplerinin derecesini yükseltir.",
+  "dua": "Yâ Râfi'! Derecemizi iman, ilim ve güzel ahlâkla yükselt.",
+  "ayet": "58:11"
  },
  {
   "arapca": "الْمُعِزُّ",
   "ad": "el-Muiz",
-  "anlam": "İzzet ve şeref veren"
+  "anlam": "İzzet ve şeref veren",
+  "aciklama": "Dilediğine şeref ve değer verir. Gerçek izzet O'ndandır.",
+  "dua": "Yâ Muiz! Bizi imanla ve sana kullukla aziz eyle.",
+  "ayet": "3:26"
  },
  {
   "arapca": "الْمُذِلُّ",
   "ad": "el-Müzil",
-  "anlam": "Dilediğini zelil kılan"
+  "anlam": "Dilediğini zelil kılan",
+  "aciklama": "Hak edeni zelil kılar; O'nun alçalttığını kimse yükseltemez.",
+  "dua": "Yâ Müzil! Bizi dünyada ve âhirette zelil olmaktan koru.",
+  "ayet": "3:26"
  },
  {
   "arapca": "السَّمِيعُ",
   "ad": "es-Semî'",
-  "anlam": "Her şeyi işiten"
+  "anlam": "Her şeyi işiten",
+  "aciklama": "Gizli açık her sesi, içimizden geçen duayı bile işitir.",
+  "dua": "Yâ Semî'! Duamızı işit ve kabul buyur.",
+  "ayet": "2:127"
  },
  {
   "arapca": "الْبَصِيرُ",
   "ad": "el-Basîr",
-  "anlam": "Her şeyi gören"
+  "anlam": "Her şeyi gören",
+  "aciklama": "Her şeyi görür. Karanlıkta ve gizlide olan da O'na açıktır.",
+  "dua": "Yâ Basîr! Bize doğruyu doğru, yanlışı yanlış göster.",
+  "ayet": "40:44"
  },
  {
   "arapca": "الْحَكَمُ",
   "ad": "el-Hakem",
-  "anlam": "Hüküm veren"
+  "anlam": "Hüküm veren",
+  "aciklama": "Son hükmü O verir; hükmü haktır, kimse onu bozamaz.",
+  "dua": "Yâ Hakem! Aramızda hak ile hükmet, bizi hükmüne razı eyle.",
+  "ayet": "6:114"
  },
  {
   "arapca": "الْعَدْلُ",
   "ad": "el-Adl",
-  "anlam": "Mutlak adalet sahibi"
+  "anlam": "Mutlak adalet sahibi",
+  "aciklama": "Tam adalet sahibidir, hiç kimseye zerre kadar zulmetmez.",
+  "dua": "Yâ Adl! Bizi adaletten ayırma, kimsenin hakkını yedirme.",
+  "ayet": "16:90"
  },
  {
   "arapca": "اللَّطِيفُ",
   "ad": "el-Latîf",
-  "anlam": "Lütfeden, en ince şeyleri bilen"
+  "anlam": "Lütfeden, en ince şeyleri bilen",
+  "aciklama": "En ince ve gizli şeyleri bilir; kullarına fark ettirmeden iyilikte bulunur.",
+  "dua": "Yâ Latîf! Bize lütfunla muamele et, ummadığımız yerden ferahlık ver.",
+  "ayet": "42:19"
  },
  {
   "arapca": "الْخَبِيرُ",
   "ad": "el-Habîr",
-  "anlam": "Her şeyden haberdar olan"
+  "anlam": "Her şeyden haberdar olan",
+  "aciklama": "Her şeyin iç yüzünden haberdardır.",
+  "dua": "Yâ Habîr! Hâlimizi bizden iyi bilirsin. İçimizi dışımızdan daha hayırlı eyle.",
+  "ayet": "67:14"
  },
  {
   "arapca": "الْحَلِيمُ",
   "ad": "el-Halîm",
-  "anlam": "Cezalandırmada acele etmeyen"
+  "anlam": "Cezalandırmada acele etmeyen",
+  "aciklama": "Günah işleyeni hemen cezalandırmaz, tövbe etmesi için süre tanır.",
+  "dua": "Yâ Halîm! Bize yumuşak huyluluk ver, öfkemizi yenmemizi nasip et.",
+  "ayet": "2:263"
  },
  {
   "arapca": "الْعَظِيمُ",
   "ad": "el-Azîm",
-  "anlam": "Pek yüce, pek büyük"
+  "anlam": "Pek yüce, pek büyük",
+  "aciklama": "Büyüklüğünü akıl kavrayamaz. Her şey O'nun azameti karşısında küçüktür.",
+  "dua": "Yâ Azîm! Sıkıntımız büyük olsa da sen daha büyüksün. Bizi ferahlığa çıkar.",
+  "ayet": "42:4"
  },
  {
   "arapca": "الْغَفُورُ",
   "ad": "el-Gafûr",
-  "anlam": "Çok bağışlayan"
+  "anlam": "Çok bağışlayan",
+  "aciklama": "Bağışlaması çoktur; günahı örter ve affeder.",
+  "dua": "Yâ Gafûr! Bizi, anne babamızı ve bütün müminleri bağışla.",
+  "ayet": "39:53"
  },
  {
   "arapca": "الشَّكُورُ",
   "ad": "eş-Şekûr",
-  "anlam": "Az iyiliğe çok karşılık veren"
+  "anlam": "Az iyiliğe çok karşılık veren",
+  "aciklama": "Az bir iyiliğe bile kat kat karşılık verir.",
+  "dua": "Yâ Şekûr! Bizi şükreden kullarından eyle, az amelimizi çok say.",
+  "ayet": "35:34"
  },
  {
   "arapca": "الْعَلِيُّ",
   "ad": "el-Aliyy",
-  "anlam": "Çok yüce"
+  "anlam": "Çok yüce",
+  "aciklama": "Her şeyin üstündedir, O'ndan yüce hiçbir şey yoktur.",
+  "dua": "Yâ Aliyy! Bizi katında değerli olan işlere yönelt.",
+  "ayet": "42:4"
  },
  {
   "arapca": "الْكَبِيرُ",
   "ad": "el-Kebîr",
-  "anlam": "Pek büyük"
+  "anlam": "Pek büyük",
+  "aciklama": "Büyüklüğünün sınırı yoktur; her şeyden büyüktür.",
+  "dua": "Yâ Kebîr! Gözümüzde dünyayı küçült, senin sevgini büyüt.",
+  "ayet": "13:9"
  },
  {
   "arapca": "الْحَفِيظُ",
   "ad": "el-Hafîz",
-  "anlam": "Koruyup gözeten"
+  "anlam": "Koruyup gözeten",
+  "aciklama": "Her şeyi korur ve gözetir; yapılanların hiçbirini kaybetmez.",
+  "dua": "Yâ Hafîz! Bizi, ailemizi ve imanımızı her türlü kötülükten koru.",
+  "ayet": "11:57"
  },
  {
   "arapca": "الْمُقِيتُ",
   "ad": "el-Mukît",
-  "anlam": "Her canlının rızkını veren"
+  "anlam": "Her canlının rızkını veren",
+  "aciklama": "Her canlının ihtiyacı olan gıdayı verir, her şeye gücü yeter.",
+  "dua": "Yâ Mukît! Bedenimizin ve ruhumuzun gıdasını eksik etme, açları doyur.",
+  "ayet": "4:85"
  },
  {
   "arapca": "الْحَسِيبُ",
   "ad": "el-Hasîb",
-  "anlam": "Hesaba çeken, kullarına yeten"
+  "anlam": "Hesaba çeken, kullarına yeten",
+  "aciklama": "Kullarının yaptıklarını hesaba çeker; kendisine güvenene yeter.",
+  "dua": "Yâ Hasîb! Hesabımızı kolay eyle. Sen bize yetersin.",
+  "ayet": "4:86"
  },
  {
   "arapca": "الْجَلِيلُ",
   "ad": "el-Celîl",
-  "anlam": "Azamet ve ululuk sahibi"
+  "anlam": "Azamet ve ululuk sahibi",
+  "aciklama": "Azamet, ululuk ve yücelik sahibidir.",
+  "dua": "Yâ Celîl! Kalbimize saygını ve sevgini yerleştir.",
+  "ayet": "55:27"
  },
  {
   "arapca": "الْكَرِيمُ",
   "ad": "el-Kerîm",
-  "anlam": "Çok cömert"
+  "anlam": "Çok cömert",
+  "aciklama": "Çok cömerttir; istenmeden verir, verdiğini başa kakmaz.",
+  "dua": "Yâ Kerîm! Bize cömertliğinle muamele et, bizi de cömert eyle.",
+  "ayet": "82:6"
  },
  {
   "arapca": "الرَّقِيبُ",
   "ad": "er-Rakîb",
-  "anlam": "Her an gözetleyen"
+  "anlam": "Her an gözetleyen",
+  "aciklama": "Kullarını her an görür ve gözetir, hiçbir şey O'ndan gizli kalmaz.",
+  "dua": "Yâ Rakîb! Her an senin gözetiminde olduğumuzu unutturma.",
+  "ayet": "4:1"
  },
  {
   "arapca": "الْمُجِيبُ",
   "ad": "el-Mücîb",
-  "anlam": "Dualara karşılık veren"
+  "anlam": "Dualara karşılık veren",
+  "aciklama": "Dua edenin duasını işitir ve ona karşılık verir.",
+  "dua": "Yâ Mücîb! Ellerimizi açtık, sana yöneldik. Bizi boş çevirme.",
+  "ayet": "11:61"
  },
  {
   "arapca": "الْوَاسِعُ",
   "ad": "el-Vâsi'",
-  "anlam": "İlmi ve rahmeti her şeyi kuşatan"
+  "anlam": "İlmi ve rahmeti her şeyi kuşatan",
+  "aciklama": "İlmi, rahmeti ve ihsanı her şeyi kuşatır.",
+  "dua": "Yâ Vâsi'! Rahmetini, rızkını ve ilmini bize genişlet.",
+  "ayet": "2:115"
  },
  {
   "arapca": "الْحَكِيمُ",
   "ad": "el-Hakîm",
-  "anlam": "Her işi hikmetli olan"
+  "anlam": "Her işi hikmetli olan",
+  "aciklama": "Her işini yerli yerinde yapar, hiçbir işi boşuna değildir.",
+  "dua": "Yâ Hakîm! Bize hikmet ver. Başımıza gelendeki hayrı görmemizi nasip et.",
+  "ayet": "2:129"
  },
  {
   "arapca": "الْوَدُودُ",
   "ad": "el-Vedûd",
-  "anlam": "Çok seven ve sevilen"
+  "anlam": "Çok seven ve sevilen",
+  "aciklama": "Kullarını çok sever ve sevilmeye en layık olandır.",
+  "dua": "Yâ Vedûd! Bize sevgini ver, seni sevenlerin sevgisini ver. Aramıza sevgi koy.",
+  "ayet": "11:90"
  },
  {
   "arapca": "الْمَجِيدُ",
   "ad": "el-Mecîd",
-  "anlam": "Şanı yüce ve şerefli"
+  "anlam": "Şanı yüce ve şerefli",
+  "aciklama": "Şanı yücedir, iyiliği ve ikramı boldur.",
+  "dua": "Yâ Mecîd! Bizi şanına yakışır şekilde seni övenlerden eyle.",
+  "ayet": "11:73"
  },
  {
   "arapca": "الْبَاعِثُ",
   "ad": "el-Bâis",
-  "anlam": "Ölüleri dirilten"
+  "anlam": "Ölüleri dirilten",
+  "aciklama": "Ölüleri diriltir, kullarına peygamber gönderir.",
+  "dua": "Yâ Bâis! Gaflette kalan kalplerimizi uyandır, bizi iyilerle birlikte dirilt.",
+  "ayet": "22:7"
  },
  {
   "arapca": "الشَّهِيدُ",
   "ad": "eş-Şehîd",
-  "anlam": "Her şeye şahit olan"
+  "anlam": "Her şeye şahit olan",
+  "aciklama": "Her yerde olup biteni görür ve bilir; her şeye şahittir.",
+  "dua": "Yâ Şehîd! Son nefesimizde kelime-i şehadet getirmeyi nasip et.",
+  "ayet": "58:6"
  },
  {
   "arapca": "الْحَقُّ",
   "ad": "el-Hak",
-  "anlam": "Varlığı gerçek olan"
+  "anlam": "Varlığı gerçek olan",
+  "aciklama": "Varlığı kesindir, hiç değişmez. Sözü ve hükmü gerçektir.",
+  "dua": "Yâ Hak! Bizi hakkı bilen, hakkı söyleyen ve hakka uyanlardan eyle.",
+  "ayet": "22:6"
  },
  {
   "arapca": "الْوَكِيلُ",
   "ad": "el-Vekîl",
-  "anlam": "Güvenilip dayanılan"
+  "anlam": "Güvenilip dayanılan",
+  "aciklama": "İşini O'na bırakana yeter; güvenilecek en güzel vekildir.",
+  "dua": "Yâ Vekîl! İşimizi sana bıraktık. Sen bize yetersin, ne güzel vekilsin.",
+  "ayet": "3:173"
  },
  {
   "arapca": "الْقَوِيُّ",
   "ad": "el-Kaviyy",
-  "anlam": "Çok güçlü"
+  "anlam": "Çok güçlü",
+  "aciklama": "Gücü sınırsızdır, hiçbir şey O'nu âciz bırakamaz.",
+  "dua": "Yâ Kaviyy! Zayıf düştüğümüzde bize güç ver.",
+  "ayet": "22:40"
  },
  {
   "arapca": "الْمَتِينُ",
   "ad": "el-Metîn",
-  "anlam": "Gücü sarsılmaz"
+  "anlam": "Gücü sarsılmaz",
+  "aciklama": "Gücü sarsılmaz ve hiç azalmaz.",
+  "dua": "Yâ Metîn! Ayaklarımızı dininde sabit kıl, irademizi sağlamlaştır.",
+  "ayet": "51:58"
  },
  {
   "arapca": "الْوَلِيُّ",
   "ad": "el-Veliyy",
-  "anlam": "Müminlerin dostu ve yardımcısı"
+  "anlam": "Müminlerin dostu ve yardımcısı",
+  "aciklama": "İnananların dostudur, onları karanlıktan aydınlığa çıkarır.",
+  "dua": "Yâ Veliyy! Bize dost ol, bizi sevdiğin kullarına kat.",
+  "ayet": "2:257"
  },
  {
   "arapca": "الْحَمِيدُ",
   "ad": "el-Hamîd",
-  "anlam": "Övülmeye layık olan"
+  "anlam": "Övülmeye layık olan",
+  "aciklama": "Bütün övgülere layıktır; her hamd O'na aittir.",
+  "dua": "Yâ Hamîd! Verdiğin ve vermediğin her şey için sana hamdolsun.",
+  "ayet": "35:15"
  },
  {
   "arapca": "الْمُحْصِي",
   "ad": "el-Muhsî",
-  "anlam": "Her şeyin sayısını bilen"
+  "anlam": "Her şeyin sayısını bilen",
+  "aciklama": "Her şeyin sayısını ve ölçüsünü tek tek bilir.",
+  "dua": "Yâ Muhsî! Günlerimizi hayırla doldur, hesabımızı kolaylaştır.",
+  "ayet": "72:28"
  },
  {
   "arapca": "الْمُبْدِئُ",
   "ad": "el-Mübdi'",
-  "anlam": "İlk kez, örneksiz yaratan"
+  "anlam": "İlk kez, örneksiz yaratan",
+  "aciklama": "Varlıkları örneği olmadan ilk kez yaratır.",
+  "dua": "Yâ Mübdi'! Başladığımız işleri hayırla başlat.",
+  "ayet": "85:13"
  },
  {
   "arapca": "الْمُعِيدُ",
   "ad": "el-Muîd",
-  "anlam": "Yeniden yaratan"
+  "anlam": "Yeniden yaratan",
+  "aciklama": "Yarattıklarını ölümden sonra yeniden diriltir.",
+  "dua": "Yâ Muîd! Bizi yeniden dirilttiğin gün yüzümüzü ak eyle.",
+  "ayet": "85:13"
  },
  {
   "arapca": "الْمُحْيِي",
   "ad": "el-Muhyî",
-  "anlam": "Hayat veren"
+  "anlam": "Hayat veren",
+  "aciklama": "Hayat verir; ölü toprağı da ölü kalpleri de diriltir.",
+  "dua": "Yâ Muhyî! Kalbimizi iman ve Kur'an ile dirilt.",
+  "ayet": "30:50"
  },
  {
   "arapca": "الْمُمِيتُ",
   "ad": "el-Mümît",
-  "anlam": "Ölümü yaratan"
+  "anlam": "Ölümü yaratan",
+  "aciklama": "Ölümü yaratır; her canlının ecelini belirler.",
+  "dua": "Yâ Mümît! Canımızı iman üzere al, son nefesimizi kolaylaştır.",
+  "ayet": "10:56"
  },
  {
   "arapca": "الْحَيُّ",
   "ad": "el-Hayy",
-  "anlam": "Ezelî ve ebedî hayat sahibi"
+  "anlam": "Ezelî ve ebedî hayat sahibi",
+  "aciklama": "Diridir; başlangıcı ve sonu olmayan bir hayatla yaşar, uyumaz ve ölmez.",
+  "dua": "Yâ Hayy! Rahmetinle bize yardım et, kalbimizi diri tut.",
+  "ayet": "3:2"
  },
  {
   "arapca": "الْقَيُّومُ",
   "ad": "el-Kayyûm",
-  "anlam": "Her şeyi ayakta tutan"
+  "anlam": "Her şeyi ayakta tutan",
+  "aciklama": "Kendi varlığıyla ayaktadır; bütün varlıkları da ayakta tutar.",
+  "dua": "Yâ Kayyûm! Her işimizi düzelt, bizi bir an bile kendimize bırakma.",
+  "ayet": "3:2"
  },
  {
   "arapca": "الْوَاجِدُ",
   "ad": "el-Vâcid",
-  "anlam": "Hiçbir şeye muhtaç olmayan"
+  "anlam": "Hiçbir şeye muhtaç olmayan",
+  "aciklama": "İstediği her şeyi bulur, hiçbir şeye muhtaç değildir.",
+  "dua": "Yâ Vâcid! Aradığımız hayrı bize buldur, bizi sana muhtaç olduğunu bilenlerden eyle."
  },
  {
   "arapca": "الْمَاجِدُ",
   "ad": "el-Mâcid",
-  "anlam": "Şanı büyük, keremi bol"
+  "anlam": "Şanı büyük, keremi bol",
+  "aciklama": "Şanı büyüktür, keremi ve ihsanı boldur.",
+  "dua": "Yâ Mâcid! Kereminden bize de pay ver."
  },
  {
   "arapca": "الْوَاحِدُ",
   "ad": "el-Vâhid",
-  "anlam": "Tek olan"
+  "anlam": "Tek olan",
+  "aciklama": "Birdir; zâtında, sıfatlarında ve işlerinde ortağı yoktur.",
+  "dua": "Yâ Vâhid! Bizi yalnız sana kul olanlardan eyle.",
+  "ayet": "2:163"
  },
  {
   "arapca": "الصَّمَدُ",
   "ad": "es-Samed",
-  "anlam": "Herkesin muhtaç olduğu, kendisi muhtaç olmayan"
+  "anlam": "Herkesin muhtaç olduğu, kendisi muhtaç olmayan",
+  "aciklama": "Her şey O'na muhtaçtır, O hiçbir şeye muhtaç değildir.",
+  "dua": "Yâ Samed! Sana muhtacız. Bizi senden başkasına muhtaç etme.",
+  "ayet": "112:2"
  },
  {
   "arapca": "الْقَادِرُ",
   "ad": "el-Kâdir",
-  "anlam": "Her şeye gücü yeten"
+  "anlam": "Her şeye gücü yeten",
+  "aciklama": "Dilediğini dilediği gibi yapmaya gücü yeter.",
+  "dua": "Yâ Kâdir! Senin her şeye gücün yeter. Zorluğumuzu kolaylığa çevir.",
+  "ayet": "17:99"
  },
  {
   "arapca": "الْمُقْتَدِرُ",
   "ad": "el-Muktedir",
-  "anlam": "Her şeye üstün kudret sahibi"
+  "anlam": "Her şeye üstün kudret sahibi",
+  "aciklama": "Kudreti her şeyin üstündedir, her güç O'nun elindedir.",
+  "dua": "Yâ Muktedir! Bize iyilik yapmaya güç ver.",
+  "ayet": "54:55"
  },
  {
   "arapca": "الْمُقَدِّمُ",
   "ad": "el-Mukaddim",
-  "anlam": "Dilediğini öne alan"
+  "anlam": "Dilediğini öne alan",
+  "aciklama": "Dilediğini öne geçirir, önceliği O belirler.",
+  "dua": "Yâ Mukaddim! Bizi hayır işlerinde önde gidenlerden eyle."
  },
  {
   "arapca": "الْمُؤَخِّرُ",
   "ad": "el-Muahhir",
-  "anlam": "Dilediğini geriye bırakan"
+  "anlam": "Dilediğini geriye bırakan",
+  "aciklama": "Dilediğini geriye bırakır; her şeyin vaktini O belirler.",
+  "dua": "Yâ Muahhir! Bizi iyilikte geri kalanlardan eyleme. Geciken işlerimizi hayra çevir.",
+  "ayet": "14:42"
  },
  {
   "arapca": "الْأَوَّلُ",
   "ad": "el-Evvel",
-  "anlam": "Varlığının başlangıcı olmayan"
+  "anlam": "Varlığının başlangıcı olmayan",
+  "aciklama": "Her şeyden öncedir, varlığının başlangıcı yoktur.",
+  "dua": "Yâ Evvel! Her işimize senin adınla başlamayı nasip et.",
+  "ayet": "57:3"
  },
  {
   "arapca": "الْآخِرُ",
   "ad": "el-Âhir",
-  "anlam": "Varlığının sonu olmayan"
+  "anlam": "Varlığının sonu olmayan",
+  "aciklama": "Her şey yok olsa da O kalır, varlığının sonu yoktur.",
+  "dua": "Yâ Âhir! Sonumuzu hayırlı eyle.",
+  "ayet": "57:3"
  },
  {
   "arapca": "الظَّاهِرُ",
   "ad": "ez-Zâhir",
-  "anlam": "Varlığı apaçık olan"
+  "anlam": "Varlığı apaçık olan",
+  "aciklama": "Varlığı, yarattıklarında apaçık görünür.",
+  "dua": "Yâ Zâhir! Eserlerine bakıp seni tanımayı nasip et.",
+  "ayet": "57:3"
  },
  {
   "arapca": "الْبَاطِنُ",
   "ad": "el-Bâtın",
-  "anlam": "Zâtı duyularla kavranamayan"
+  "anlam": "Zâtı duyularla kavranamayan",
+  "aciklama": "Zâtını hiçbir göz göremez, hiçbir akıl kavrayamaz; gizli olan her şeyi bilir.",
+  "dua": "Yâ Bâtın! İçimizi temizle, gizli hâllerimizi de güzel eyle.",
+  "ayet": "57:3"
  },
  {
   "arapca": "الْوَالِي",
   "ad": "el-Vâlî",
-  "anlam": "Kâinatı yöneten"
+  "anlam": "Kâinatı yöneten",
+  "aciklama": "Kâinatı ve içindeki her şeyi tek başına yönetir.",
+  "dua": "Yâ Vâlî! İşlerimizi en güzel şekilde yönet, bizi doğru yöneticilerle karşılaştır.",
+  "ayet": "13:11"
  },
  {
   "arapca": "الْمُتَعَالِي",
   "ad": "el-Müteâlî",
-  "anlam": "Her şeyden yüce olan"
+  "anlam": "Her şeyden yüce olan",
+  "aciklama": "Her türlü eksik düşünceden ve benzetmeden yücedir.",
+  "dua": "Yâ Müteâlî! Bizi seni yanlış tanımaktan koru.",
+  "ayet": "13:9"
  },
  {
   "arapca": "الْبَرُّ",
   "ad": "el-Berr",
-  "anlam": "İyiliği ve ihsanı bol"
+  "anlam": "İyiliği ve ihsanı bol",
+  "aciklama": "İyiliği ve ihsanı boldur, kullarına şefkatle davranır.",
+  "dua": "Yâ Berr! Bizi anne babamıza ve bütün insanlara iyilik edenlerden eyle.",
+  "ayet": "52:28"
  },
  {
   "arapca": "التَّوَّابُ",
   "ad": "et-Tevvâb",
-  "anlam": "Tövbeleri çok kabul eden"
+  "anlam": "Tövbeleri çok kabul eden",
+  "aciklama": "Tövbeye yöneltir ve edilen tövbeyi kabul eder.",
+  "dua": "Yâ Tevvâb! Tövbemizi kabul et, bizi tekrar günaha döndürme.",
+  "ayet": "2:128"
  },
  {
   "arapca": "الْمُنْتَقِمُ",
   "ad": "el-Müntakım",
-  "anlam": "Suçluları cezalandıran"
+  "anlam": "Suçluları cezalandıran",
+  "aciklama": "Suçta ısrar edenlere hak ettikleri cezayı verir.",
+  "dua": "Yâ Müntakım! Zulme uğrayanlara yardım et, bizi zalimlerden eyleme.",
+  "ayet": "32:22"
  },
  {
   "arapca": "الْعَفُوُّ",
   "ad": "el-Afüvv",
-  "anlam": "Çok affeden"
+  "anlam": "Çok affeden",
+  "aciklama": "Günahları siler, affetmeyi sever.",
+  "dua": "Yâ Afüvv! Sen affedicisin, affetmeyi seversin. Bizi affet.",
+  "ayet": "4:149"
  },
  {
   "arapca": "الرَّءُوفُ",
   "ad": "er-Raûf",
-  "anlam": "Çok şefkatli"
+  "anlam": "Çok şefkatli",
+  "aciklama": "Kullarına çok şefkatlidir, onlara zor geleni istemez.",
+  "dua": "Yâ Raûf! Bize şefkat et, kalbimizde hiç kimseye kin bırakma.",
+  "ayet": "59:10"
  },
  {
   "arapca": "مَالِكُ الْمُلْكِ",
   "ad": "Mâlikü'l-mülk",
-  "anlam": "Mülkün gerçek sahibi"
+  "anlam": "Mülkün gerçek sahibi",
+  "aciklama": "Mülkün gerçek sahibidir; dilediğine verir, dilediğinden alır.",
+  "dua": "Yâ Mâlike'l-mülk! Bize emanet ettiğin nimetleri hayırda kullandır.",
+  "ayet": "3:26"
  },
  {
   "arapca": "ذُو الْجَلَالِ وَالْإِكْرَامِ",
   "ad": "Zü'l-celâli ve'l-ikrâm",
-  "anlam": "Ululuk ve ikram sahibi"
+  "anlam": "Ululuk ve ikram sahibi",
+  "aciklama": "Hem büyüklük hem de cömertlik sahibidir.",
+  "dua": "Yâ Ze'l-celâli ve'l-ikrâm! Bize ikramda bulun, bizi cennetinle sevindir.",
+  "ayet": "55:78"
  },
  {
   "arapca": "الْمُقْسِطُ",
   "ad": "el-Muksit",
-  "anlam": "Adaletle hükmeden"
+  "anlam": "Adaletle hükmeden",
+  "aciklama": "Adaletle hükmeder, herkesin hakkını verir.",
+  "dua": "Yâ Muksit! Bizi ölçüde, sözde ve işte adil eyle.",
+  "ayet": "3:18"
  },
  {
   "arapca": "الْجَامِعُ",
   "ad": "el-Câmi'",
-  "anlam": "Bir araya toplayan"
+  "anlam": "Bir araya toplayan",
+  "aciklama": "İnsanları hesap gününde toplar; dağınık olanı bir araya getirir.",
+  "dua": "Yâ Câmi'! Ayrı düşenleri kavuştur, bizi iyilikte bir araya getir.",
+  "ayet": "3:9"
  },
  {
   "arapca": "الْغَنِيُّ",
   "ad": "el-Ganiyy",
-  "anlam": "Hiçbir şeye ihtiyacı olmayan"
+  "anlam": "Hiçbir şeye ihtiyacı olmayan",
+  "aciklama": "Hiç kimseye muhtaç değildir, herkes O'na muhtaçtır.",
+  "dua": "Yâ Ganiyy! Bize gönül zenginliği ver.",
+  "ayet": "35:15"
  },
  {
   "arapca": "الْمُغْنِي",
   "ad": "el-Muğnî",
-  "anlam": "Dilediğini zengin kılan"
+  "anlam": "Dilediğini zengin kılan",
+  "aciklama": "Dilediğini zengin kılar, ihtiyaçları giderir.",
+  "dua": "Yâ Muğnî! Bizi helâlinle yetindir, harama muhtaç etme.",
+  "ayet": "53:48"
  },
  {
   "arapca": "الْمَانِعُ",
   "ad": "el-Mâni'",
-  "anlam": "Dilediğine engel olan"
+  "anlam": "Dilediğine engel olan",
+  "aciklama": "Dilemediği şeye engel olur; kullarını zararlı şeylerden alıkoyar.",
+  "dua": "Yâ Mâni'! Bize gelecek kötülüklere engel ol.",
+  "ayet": "35:2"
  },
  {
   "arapca": "الضَّارُّ",
   "ad": "ed-Dârr",
-  "anlam": "Zararı da hikmetiyle yaratan"
+  "anlam": "Zararı da hikmetiyle yaratan",
+  "aciklama": "Zarar da fayda da O'nun bilgisi ve izniyle olur; O'nun izni olmadan kimse zarar veremez.",
+  "dua": "Yâ Dârr! Bizi her türlü zarardan koru, bizi kimseye zarar verenlerden eyleme.",
+  "ayet": "6:17"
  },
  {
   "arapca": "النَّافِعُ",
   "ad": "en-Nâfi'",
-  "anlam": "Fayda veren"
+  "anlam": "Fayda veren",
+  "aciklama": "Faydalı olan her şeyi O yaratır.",
+  "dua": "Yâ Nâfi'! Bize faydalı ömür ver, bizi insanlara faydalı eyle.",
+  "ayet": "48:11"
  },
  {
   "arapca": "النُّورُ",
   "ad": "en-Nûr",
-  "anlam": "Âlemleri aydınlatan"
+  "anlam": "Âlemleri aydınlatan",
+  "aciklama": "Gökleri ve yeri aydınlatır, kalplere iman nuru verir.",
+  "dua": "Yâ Nûr! Kalbimizi, yolumuzu ve kabrimizi aydınlat.",
+  "ayet": "24:35"
  },
  {
   "arapca": "الْهَادِي",
   "ad": "el-Hâdî",
-  "anlam": "Doğru yola ileten"
+  "anlam": "Doğru yola ileten",
+  "aciklama": "Kullarına doğru yolu gösterir ve onları o yola ulaştırır.",
+  "dua": "Yâ Hâdî! Bizi doğru yoluna ilet, o yoldan ayırma.",
+  "ayet": "25:31"
  },
  {
   "arapca": "الْبَدِيعُ",
   "ad": "el-Bedî'",
-  "anlam": "Eşi ve örneği olmayan, eşsiz yaratan"
+  "anlam": "Eşi ve örneği olmayan, eşsiz yaratan",
+  "aciklama": "Eşi benzeri olmadan, örneksiz yaratır.",
+  "dua": "Yâ Bedî'! Yarattıklarındaki güzelliği görüp şükretmeyi nasip et.",
+  "ayet": "2:117"
  },
  {
   "arapca": "الْبَاقِي",
   "ad": "el-Bâkî",
-  "anlam": "Varlığı sürekli olan"
+  "anlam": "Varlığı sürekli olan",
+  "aciklama": "Varlığı süreklidir; her şey geçer, O kalır.",
+  "dua": "Yâ Bâkî! Bize kalıcı iyilikler yapmayı nasip et.",
+  "ayet": "55:27"
  },
  {
   "arapca": "الْوَارِثُ",
   "ad": "el-Vâris",
-  "anlam": "Her şeyin son sahibi"
+  "anlam": "Her şeyin son sahibi",
+  "aciklama": "Her şey yok olduğunda mülk yine O'na kalır.",
+  "dua": "Yâ Vâris! Bizi cennetine vâris olanlardan eyle.",
+  "ayet": "15:23"
  },
  {
   "arapca": "الرَّشِيدُ",
   "ad": "er-Reşîd",
-  "anlam": "Doğru yolu gösteren"
+  "anlam": "Doğru yolu gösteren",
+  "aciklama": "Her işi doğrudur, kullarına doğruyu gösterir.",
+  "dua": "Yâ Reşîd! Bize işimizde doğruyu ve çıkış yolunu göster.",
+  "ayet": "18:10"
  },
  {
   "arapca": "الصَّبُورُ",
   "ad": "es-Sabûr",
-  "anlam": "Çok sabırlı"
+  "anlam": "Çok sabırlı",
+  "aciklama": "Çok sabırlıdır, ceza vermekte acele etmez.",
+  "dua": "Yâ Sabûr! Zorluklar karşısında bize sabır ver, bizi isyandan koru."
  }
 ]
