@@ -1,5 +1,2 @@
-Akista gorunmesini istedigin dikey (1080x1920) mp4 videolari bu klasore koy.
-Yanina ayni adli .json bilgi dosyasini da koy (ayet video\yayina_hazir icinde ikisi birlikte durur).
-
-Koyduktan sonra derle.bat ile yeni APK al; uygulama buradaki butun mp4 dosyalarini kendiliginden akisa ekler.
-Her video uygulamanin boyutunu kendi boyutu kadar buyutur (tanesi 4-8 MB). R2 acilinca videolar oradan gelecek.
+Akis videolari internetten gelir: video_yukle.bat ile yayinlanir.
+Bir video internetsiz de oynasin istersen mp4'u ve ayni adli .json dosyasini bu klasore koyup yeniden derle.
